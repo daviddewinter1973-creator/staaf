@@ -440,7 +440,7 @@ R.commissions = function () {
       '<ul class="ticks">' + C.incl.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul></div></div>' +
     '<blockquote class="quote">' + C.quote + '</blockquote>' +
     '<section class="split block" id="begin"><div><h2 class="h2">' + C.formTitle + '</h2><p class="lede">' + C.formText + '</p>' +
-      '<p class="label" style="margin-top:34px">' + C.direct + '</p><p style="margin:0"><a href="' + c.whatsapp + '">WhatsApp ' + c.phone + '</a><br><a href="mailto:' + c.commissions + '">' + c.commissions + '</a><br><a href="' + c.instagram + '">@commissions_by_staaf</a></p></div>' +
+      '<p class="label" style="margin-top:34px">' + C.direct + '</p><p style="margin:0"><a href="' + c.whatsapp + '">WhatsApp ' + c.phone + '</a><br><a href="mailto:' + c.commissions + '">' + c.commissions + '</a><br><a href="' + c.instagramCommissions + '">@commissions_by_staaf</a></p></div>' +
       '<form class="ask" id="comform" style="margin:0"><label class="field"><span>' + T.name + '</span><input name="naam" required autocomplete="name"></label>' +
       '<label class="field"><span>' + C.what + '</span><select name="wat">' + C.whatOpts.map(function (o) { return '<option>' + o + '</option>'; }).join('') + '</select></label>' +
       '<label class="field"><span>' + C.fmt + '</span><select name="formaat">' + C.fmtOpts.map(function (o) { return '<option>' + o + '</option>'; }).join('') + '</select></label>' +
@@ -473,9 +473,10 @@ R.thanks = function () {
 /* ---------- Voorwaarden, privacy en annuleren (wettelijk verplicht voor een webwinkel) ---------- */
 function legalWho() {
   var c = DATA.contact;
-  return '<p>Galerie Staaf (David de Winter)<br>' + c.address.join('<br>') + '<br>' +
+  return '<p>Staaf (David de Winter)<br>' + c.address.join('<br>') + '<br>' +
     'KvK ' + c.kvk + ' · ' + (L === 'en' ? 'VAT' : 'btw') + ' ' + c.btw + '<br>' +
-    '<a href="mailto:' + c.email + '">' + c.email + '</a> · <a href="tel:' + c.tel + '">' + c.phone + '</a></p>';
+    '<a href="mailto:' + c.email + '">' + c.email + '</a> · <a href="tel:' + c.tel + '">' + c.phone + '</a> · <a href="' + c.whatsapp + '">WhatsApp</a><br>' +
+    (L === 'en' ? 'Reachable by email, phone and WhatsApp. We usually reply the same day.' : 'Bereikbaar per mail, telefoon en WhatsApp. We antwoorden meestal dezelfde dag.') + '</p>';
 }
 var LEGAL = {
   nl: {
