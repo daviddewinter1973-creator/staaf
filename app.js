@@ -44,11 +44,16 @@ var STR = {
     thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen. Toch van gedachten veranderd? Je hebt 14 dagen bedenktijd: <a href="/annuleren">bestelling annuleren</a>.',
     thanksBack: 'Terug naar het werk',
     aboutTitle: 'Over Staaf',
-    about: ['Begin jaren negentig werd de kunstenaar bekend onder de naam Staaf, met een reeks schilderijen over zijn oranje alter ego, dat ook Staaf heet. Die schilderijen kwamen voort uit gebeurtenissen die hij vastlegde in een geschilderd dagboek.',
-      'In de jaren daarna veranderde het werk van vorm, karakter en inhoud. De naam bleef.',
-      'Tegenwoordig schildert Staaf intuïtiever. Hij houdt van het niet weten waar een schilderij heen gaat. Elke laag, vaak met een totaal ander onderwerp, laat sporen achter die samen het uiteindelijke beeld vormen. Het schilderij maakt zichzelf. Het werk is levendig, doorleefd en heeft vaak een humoristische kant.',
-      'In de film- en reclamewereld kent men Staaf onder zijn eigen naam, David de Winter. Voor commercials, korte films en animaties werd hij nationaal en internationaal bekroond.',
-      'Atelier en galerie Staaf zit sinds 2005 aan de Bloemgracht in het centrum van Amsterdam.'],
+    about: ['Toen corona de stad stillegde, ging Staaf wandelen. Lang, en vaak door straten waar niemand liep. Daar zag hij wat hij jarenlang was voorbijgelopen: vuilniszakken tegen een Amsterdammertje, een meisje op de fiets voor rood, een kauw op een fietsstuur.',
+      '“Ik ben gaan proberen die schoonheid heel precies vast te leggen, in olieverf.” Zo begon in 2020 Mokum in olie. Het is zijn meest realistische werk tot nu toe. Dat had niemand zien aankomen, hijzelf ook niet.',
+      'Daarvoor schilderde hij dertig jaar heel anders. Eerst een oranje mannetje in een geschilderd dagboek, dat Staaf heette en zijn naam doorgaf. Later kaalkopjes, verleidelijke vrouwen en doeken van wel tien lagen, waarin elke laag sporen achterlaat. Dat werk staat onder ouder werk.',
+      'Er loopt wel een lijn doorheen. Er sijpelt altijd een grapje in. “Ik vertel serieuze verhalen, maar wel altijd op een lichte toon.”',
+      'Overdag heet hij David de Winter. Hij was art director bij Ogilvy, Lowe en Young &amp; Rubicam en werkt nu als regisseur. Hij kijkt naar een straat zoals naar een shot.',
+      'Sinds 2005 zit hij aan de Bloemgracht 158, met uitzicht op de Westertoren. Dat was altijd zijn droom. Hij noemt zichzelf een mazzelaar. Daar valt wat voor te zeggen.'],
+    seenTitle: 'Gezien bij',
+    seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Overzichtstentoonstelling 50 jaar Staaf, Vrij Paleis'], ['2021', 'Boek Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Wekelijkse rubriek Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['sinds 2008', 'Open Ateliers Jordaan']],
+    olderWork: 'Ouder werk',
+    terms3: 'Liever in termijnen? Je kunt renteloos in termijnen betalen. Stel een vraag, dan regelen we het.',
     visit: 'Langskomen', visitText: 'De galerie is geen winkel met vaste openingstijden. Stuur even een berichtje, dan spreken we een moment af.',
     whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
     soldHead: 'Al verkocht', soldIntro: 'Deze werken hebben een thuis gevonden. Iets in deze geest, maar dan van jou? Dat kan in opdracht.',
@@ -95,11 +100,16 @@ var STR = {
     thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery. Changed your mind? You have 14 days: <a href="/en/cancel">cancel your order</a>.',
     thanksBack: 'Back to the work',
     aboutTitle: 'About Staaf',
-    about: ['In the early nineties the artist became known under the name Staaf, with a series of paintings featuring his orange alter ego, also called Staaf. These paintings were inspired by events he recorded in a painted diary.',
-      'In the years since, the work has changed in form, character and content. The name has stayed the same.',
-      'Today Staaf paints more intuitively. He likes not knowing where a painting will lead. Each layer, often with a completely different subject, leaves traces that together form the final image. The painting creates itself. The work is lively, lived-in and often has a humorous side.',
-      'In film and advertising, Staaf is known by his real name, David de Winter. His commercials, short films and animations have won awards at home and abroad.',
-      'The Staaf studio and gallery has been on the Bloemgracht in the centre of Amsterdam since 2005.'],
+    about: ['When covid brought the city to a standstill, Staaf went walking. Long walks, often through streets where nobody else was. There he saw what he had walked past for years: rubbish bags against an Amsterdammertje bollard, a girl on her bike at a red light, a jackdaw on a bicycle handlebar.',
+      '“I started trying to capture that beauty very precisely, in oil.” That is how Mokum in oil began, in 2020. It is his most realistic work so far. Nobody saw that coming, including him.',
+      'Before that, he painted very differently for thirty years. First an orange little man in a painted diary, called Staaf, who passed his name on. Later bald heads, seductive women and canvases of up to ten layers, each leaving traces. That work is under earlier work.',
+      'There is a thread running through it. A joke always seeps in. “I tell serious stories, but always with a light touch.”',
+      'By day he is David de Winter. He was an art director at Ogilvy, Lowe and Young &amp; Rubicam and now works as a director. He looks at a street the way he looks at a shot.',
+      'Since 2005 he has been on the Bloemgracht 158, looking out on the Westertoren. That was always his dream. He calls himself a lucky man. There is something to that.'],
+    seenTitle: 'Shown at',
+    seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Retrospective 50 years of Staaf, Vrij Paleis'], ['2021', 'Book Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Weekly column Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['since 2008', 'Open Ateliers Jordaan']],
+    olderWork: 'Earlier work',
+    terms3: 'Prefer to pay in instalments? You can pay interest-free in instalments. Ask us and we will arrange it.',
     visit: 'Visit', visitText: 'The gallery is not a shop with fixed opening hours. Send a message and we will find a time.',
     whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
     soldHead: 'Already sold', soldIntro: 'These works have found a home. Want something in this spirit, made for you? That is what commissions are for.',
@@ -269,7 +279,7 @@ R.home = function () {
   if (!f.status) list.sort(function (a, b) { return (forSale(b) ? 1 : 0) - (forSale(a) ? 1 : 0); });
   var ser = DATA.series.filter(function (s) { return s.id === f.reeks; })[0];
   var sl = '<div class="filters" role="group" aria-label="' + T.series + '">' +
-    DATA.series.map(function (s) { return '<a href="' + filterHref(s.id, f.status) + '"' + (f.reeks === s.id ? ' class="on" aria-current="true"' : '') + '>' + esc(tl(s)) + '</a>'; }).join('') +
+    DATA.series.map(function (s, i) { return (i === 1 ? '<span class="flabel">' + T.olderWork + ':</span>' : '') + '<a href="' + filterHref(s.id, f.status) + '"' + (f.reeks === s.id ? ' class="on" aria-current="true"' : '') + '>' + esc(tl(s)) + '</a>'; }).join('') +
     '<a href="' + filterHref('', f.status) + '"' + (!f.reeks ? ' class="on" aria-current="true"' : '') + '>' + T.allSeries + '</a></div>';
   var st = '<div class="filters" role="group" aria-label="Status">' +
     [['', T.all], ['te-koop', T.forSale], ['verkocht', T.sold]].map(function (x) {
@@ -307,6 +317,7 @@ function buyBox(w) {
     h += '<button class="btn outline wide" data-ask="q">' + T.ask + '</button></div>';
     if (w.held) h += '<p class="note">' + T.held + '</p>';
     h += '<p class="note">' + T.pickupNote + '</p>';
+    if (w.price) h += '<p class="note">' + T.terms3 + '</p>';
   } else if (w.status === 'gereserveerd') {
     h += '<p class="state res">' + T.reserved + '</p><p class="note" style="margin:0 0 16px">' + T.resNote + '</p><div class="buttons"><button class="btn outline wide" data-ask="wait">' + T.askTitle.wait + '</button></div>';
   } else if (w.status === 'niet te koop') {
@@ -451,6 +462,7 @@ R.commissions = function () {
 R.about = function () {
   var c = DATA.contact;
   return '<div class="split over"><div><p class="kicker">Staaf · David de Winter</p><h1 class="display">' + T.aboutTitle + '</h1><div class="prose">' + T.about.map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</div>' +
+      '<h2 class="h3" style="margin:34px 0 10px">' + T.seenTitle + '</h2><dl class="seen">' + T.seen.map(function (x) { return '<div><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>'; }).join('') + '</dl>' +
       '<div class="links" style="margin-top:28px"><a class="textlink" href="' + url('commissions') + '">' + T.commissionsLink + '</a><a class="textlink" href="https://www.daviddewinter.nl">' + T.directorLink + ' ↗</a></div></div>' +
       '<figure class="portrait"><img src="/img/david.webp" width="525" height="820" alt="' + (L === 'en' ? 'David de Winter, alias Staaf' : 'David de Winter, alias Staaf') + '" fetchpriority="high"></figure></div>' +
     '<section class="split block mid"><div class="facts"><h2 class="h2">' + T.visit + '</h2><p class="lede">' + T.visitText + '</p>' +
