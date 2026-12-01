@@ -27,6 +27,7 @@ data = {
         'whatsapp': 'https://wa.me/31655790246',
         'instagram': 'https://www.instagram.com/commissions_by_staaf/',
         'twdzz': 'https://toenwedaarzozaten.netlify.app',
+        'kvk': '34248999', 'btw': 'NL001919872B29',
     },
     # Verzendkosten in centen. Originelen en ingelijste prints: ophalen of bezorgen in overleg.
     'shipping': {
