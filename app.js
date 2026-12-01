@@ -9,8 +9,8 @@ var STR = {
   nl: {
     skip: 'Naar de inhoud', gallery: 'Galerie Staaf · Bloemgracht 158', other: 'English', cart: 'Winkelwagen',
     nav: ['Werk', 'Prints', 'In opdracht', 'Toen we daar zo zaten', 'Over Staaf'],
-    heroKick: 'Galerie Staaf · Amsterdam', heroTitle: 'Schilderijen van Staaf',
-    heroLede: 'Staaf is de schildersnaam van David de Winter. Sinds 2005 werkt hij in zijn atelier en galerie aan de Bloemgracht. Hieronder staat Mokum in olie: de Amsterdamse olieverfschilderijen waar hij nu aan werkt. Ouder werk in acryl vind je bij de andere reeksen.',
+    heroKick: 'Staaf · Mokum in olie', heroTitle: 'Amsterdam, in olieverf.',
+    heroLede: 'Straten, grachten en buren, geschilderd in het atelier aan de Bloemgracht 158. Daar hangen ze ook.',
     seeForSale: 'Bekijk wat te koop is', allSeries: 'Alle reeksen', commission: 'Schilderij in opdracht',
     work: 'Werk', all: 'Alles', forSale: 'Te koop', sold: 'Verkocht', reserved: 'Gereserveerd', notForSale: 'Niet te koop',
     works: function (n) { return n === 1 ? '1 werk' : n + ' werken'; }, none: 'Hier staat (nog) niets. Kies een andere reeks.',
@@ -39,9 +39,9 @@ var STR = {
     howGet: 'Hoe wil je het ontvangen?', pickup: 'Ophalen in de galerie', pickupSub: 'Bloemgracht 158, Amsterdam. We spreken samen een moment af.',
     deliver: 'Bezorgen', deliverSub: 'Een origineel of ingelijste print brengen we zelf of laten we vervoeren. Kosten en dag spreken we na de bestelling af.',
     post: 'Per post', you: 'Jouw gegevens', street: 'Straat en huisnummer', zip: 'Postcode', city: 'Plaats', country: 'Land',
-    pay: 'Afrekenen', paying: 'Even geduld…', payNote: 'Je betaalt veilig via Mollie met iDEAL, creditcard of Bancontact.',
+    pay: 'Afrekenen', paying: 'Even geduld…', payNote: 'Je betaalt veilig via Mollie met iDEAL, creditcard of Bancontact. Je hebt 14 dagen bedenktijd, zie de <a href="/voorwaarden">voorwaarden</a>.',
     unavailable: 'Niet meer beschikbaar',
-    thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen.',
+    thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen. Toch van gedachten veranderd? Je hebt 14 dagen bedenktijd: <a href="/annuleren">bestelling annuleren</a>.',
     thanksBack: 'Terug naar het werk',
     aboutTitle: 'Over Staaf',
     about: ['Begin jaren negentig werd de kunstenaar bekend onder de naam Staaf, met een reeks schilderijen over zijn oranje alter ego, dat ook Staaf heet. Die schilderijen kwamen voort uit gebeurtenissen die hij vastlegde in een geschilderd dagboek.',
@@ -50,13 +50,18 @@ var STR = {
       'In de film- en reclamewereld kent men Staaf onder zijn eigen naam, David de Winter. Voor commercials, korte films en animaties werd hij nationaal en internationaal bekroond.',
       'Atelier en galerie Staaf zit sinds 2005 aan de Bloemgracht in het centrum van Amsterdam.'],
     visit: 'Langskomen', visitText: 'De galerie is geen winkel met vaste openingstijden. Stuur even een berichtje, dan spreken we een moment af.',
-    whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht'
+    whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
+    soldHead: 'Al verkocht', soldIntro: 'Deze werken hebben een thuis gevonden. Iets in deze geest, maar dan van jou? Dat kan in opdracht.',
+    legal: { terms: 'Voorwaarden', privacy: 'Privacy', withdraw: 'Bestelling annuleren' },
+    wdIntro: 'Je hebt 14 dagen bedenktijd vanaf de dag dat je je bestelling ontvangt. Wil je de koop annuleren? Vul dit formulier in. Je hoeft geen reden te geven. Je krijgt per mail een bevestiging.',
+    wdOrder: 'Wat heb je gekocht?', wdDate: 'Besteld of ontvangen op', wdSend: 'Ik annuleer mijn koop', wdDone: 'Je annulering is binnen. We sturen je binnen een werkdag een bevestiging met de volgende stappen.',
+    wdNote: 'Annuleren kan ook per mail of brief, met dezelfde gegevens. Schilderijen in opdracht vallen buiten de bedenktijd: die zijn speciaal voor jou gemaakt.'
   },
   en: {
     skip: 'Skip to content', gallery: 'Galerie Staaf · Bloemgracht 158', other: 'Nederlands', cart: 'Cart',
     nav: ['Work', 'Prints', 'Commissions', 'Toen we daar zo zaten', 'About'],
-    heroKick: 'Galerie Staaf · Amsterdam', heroTitle: 'Paintings by Staaf',
-    heroLede: 'Staaf is the painter name of David de Winter. Since 2005 he has worked in his studio and gallery on the Bloemgracht. Below is Mokum in oil: the Amsterdam oil paintings he is working on now. Older work in acrylic is in the other series.',
+    heroKick: 'Staaf · Mokum in oil', heroTitle: 'Amsterdam, in oil.',
+    heroLede: 'Streets, canals and neighbours, painted in the studio at Bloemgracht 158. That is where they hang, too.',
     seeForSale: 'See what is for sale', allSeries: 'All series', commission: 'Commission a painting',
     work: 'Work', all: 'All', forSale: 'For sale', sold: 'Sold', reserved: 'Reserved', notForSale: 'Not for sale',
     works: function (n) { return n === 1 ? '1 work' : n + ' works'; }, none: 'Nothing here (yet). Try another series.',
@@ -85,9 +90,9 @@ var STR = {
     howGet: 'How would you like to receive it?', pickup: 'Collect at the gallery', pickupSub: 'Bloemgracht 158, Amsterdam. We will agree on a time together.',
     deliver: 'Delivery', deliverSub: 'We deliver originals and framed prints ourselves or by art transport. Cost and day are agreed after your order.',
     post: 'By post', you: 'Your details', street: 'Street and number', zip: 'Postcode', city: 'City', country: 'Country',
-    pay: 'Checkout', paying: 'One moment…', payNote: 'Pay securely through Mollie with iDEAL, credit card or Bancontact.',
+    pay: 'Checkout', paying: 'One moment…', payNote: 'Pay securely through Mollie with iDEAL, credit card or Bancontact. You have 14 days to change your mind, see the <a href="/en/terms">terms</a>.',
     unavailable: 'No longer available',
-    thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery.',
+    thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery. Changed your mind? You have 14 days: <a href="/en/cancel">cancel your order</a>.',
     thanksBack: 'Back to the work',
     aboutTitle: 'About Staaf',
     about: ['In the early nineties the artist became known under the name Staaf, with a series of paintings featuring his orange alter ego, also called Staaf. These paintings were inspired by events he recorded in a painted diary.',
@@ -96,15 +101,20 @@ var STR = {
       'In film and advertising, Staaf is known by his real name, David de Winter. His commercials, short films and animations have won awards at home and abroad.',
       'The Staaf studio and gallery has been on the Bloemgracht in the centre of Amsterdam since 2005.'],
     visit: 'Visit', visitText: 'The gallery is not a shop with fixed opening hours. Send a message and we will find a time.',
-    whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings'
+    whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
+    soldHead: 'Already sold', soldIntro: 'These works have found a home. Want something in this spirit, made for you? That is what commissions are for.',
+    legal: { terms: 'Terms', privacy: 'Privacy', withdraw: 'Cancel an order' },
+    wdIntro: 'You have 14 days to change your mind, counting from the day you receive your order. Want to cancel? Fill in this form. You do not need to give a reason. We will confirm by email.',
+    wdOrder: 'What did you buy?', wdDate: 'Ordered or received on', wdSend: 'I cancel my purchase', wdDone: 'Your cancellation is in. Within one working day we will email you a confirmation with the next steps.',
+    wdNote: 'You can also cancel by email or letter with the same details. Commissioned paintings are excluded: they are made specially for you.'
   }
 };
 var T = STR[L];
 
 /* ---------- Adressen ---------- */
 var PATHS = {
-  nl: { home: '/', work: '/werk/', prints: '/prints', print: '/prints/', commissions: '/opdrachten', about: '/over', cart: '/winkelwagen', thanks: '/bedankt' },
-  en: { home: '/en/', work: '/en/work/', prints: '/en/prints', print: '/en/prints/', commissions: '/en/commissions', about: '/en/about', cart: '/en/cart', thanks: '/en/thanks' }
+  nl: { home: '/', work: '/werk/', prints: '/prints', print: '/prints/', commissions: '/opdrachten', about: '/over', cart: '/winkelwagen', thanks: '/bedankt', terms: '/voorwaarden', privacy: '/privacy', withdraw: '/annuleren' },
+  en: { home: '/en/', work: '/en/work/', prints: '/en/prints', print: '/en/prints/', commissions: '/en/commissions', about: '/en/about', cart: '/en/cart', thanks: '/en/thanks', terms: '/en/terms', privacy: '/en/privacy', withdraw: '/en/cancel' }
 };
 function url(name, slug, lang) { var p = PATHS[lang || L][name]; return slug ? p + slug : p; }
 function parse(path) {
@@ -195,6 +205,7 @@ function chrome() {
   navs.forEach(function (a, i) { a.textContent = T.nav[i]; if (names[i]) a.href = url(names[i]); });
   $('.nav a.ext').href = DATA ? DATA.contact.twdzz : $('.nav a.ext').href;
   var lab = $$('.foot .label'); if (L === 'en' && lab.length) { lab[2].textContent = 'Follow'; }
+  $$('.foot-legal [data-legal]').forEach(function (a) { var k = a.dataset.legal; a.textContent = T.legal[k]; a.href = url(k); });
 }
 function langLink(r) {
   var other = L === 'nl' ? 'en' : 'nl';
@@ -238,6 +249,14 @@ function filterHref(reeks, status) {
   return url('home') + (q.length ? '?' + q.join('&') : '') + '#werk';
 }
 
+function grids(list, f) {
+  if (!list.length) return '<p class="empty">' + T.none + '</p>';
+  if (f.status) return '<div class="grid">' + list.map(card).join('') + '</div>';
+  var now = list.filter(function (w) { return w.status !== 'verkocht'; }), gone = list.filter(function (w) { return w.status === 'verkocht'; });
+  return (now.length ? '<div class="grid">' + now.map(card).join('') + '</div>' : '') +
+    (gone.length ? '<div class="sold-head"><h3 class="h3">' + T.soldHead + '</h3><p>' + T.soldIntro + ' <a href="' + url('commissions') + '">' + T.commissionsLink + '</a></p></div><div class="grid sold">' + gone.map(card).join('') + '</div>' : '');
+}
+
 R.home = function () {
   var f = filterState();
   var feat = work(DATA.featured) || WORKS.filter(forSale)[0] || WORKS[0];
@@ -270,7 +289,7 @@ R.home = function () {
     '<div class="section-head" id="werk"><div class="row"><h2 class="h2">' + (ser ? esc(tl(ser)) : T.work) + '</h2><span class="count">' + T.works(list.length) + '</span></div>' +
       '<div class="filterbar">' + sl + st + '</div></div>' +
     (ser && ser.intro ? '<p class="series-intro">' + esc(tl(ser.intro)) + '</p>' : '') +
-    (list.length ? '<div class="grid">' + list.map(card).join('') + '</div>' : '<p class="empty">' + T.none + '</p>') +
+    '<div id="werkgrid">' + grids(list, f) + '</div>' +
     '<section class="tiles">' + tiles.map(function (t, i) {
       return '<a class="tile" href="' + t[1] + '"><div class="ph"><img src="' + t[2] + '" alt="" loading="lazy" width="600" height="450"></div><h3 class="h3">' + T.tiles[i][0] + (i === 2 ? ' ↗' : '') + '</h3><p>' + T.tiles[i][1] + '</p></a>';
     }).join('') + '</section>';
@@ -306,7 +325,6 @@ R.work = function (r) {
   var views = w.pics.length > 1 ? '<div class="views">' + w.pics.map(function (p, i) {
     return '<button type="button" data-view="' + i + '"' + (i ? '' : ' class="on" aria-current="true"') + ' aria-label="' + (i + 1) + '/' + w.pics.length + '"><img src="' + pic(w, i, 600) + '" alt="" loading="lazy" width="72" height="72"></button>';
   }).join('') + '</div>' : '';
-  var alt = L === 'nl' ? w.title.en : w.title.nl;
   var specs = [];
   if (w.medium) specs.push([T.medium, esc(tl(w.medium))]);
   if (w.size) specs.push([T.size, esc(w.size)]);
@@ -318,7 +336,6 @@ R.work = function (r) {
   return '<a class="crumb" href="' + (w.series[0] ? filterHref(w.series[0], '') : url('home')) + '">← ' + esc(w.series[0] ? seriesName(w.series[0]) : T.allWorks) + '</a>' +
     '<div class="product"><figure class="stage"><div class="wall">' + img(w, 0, '(max-width:860px) 92vw, 54vw', { alt: tl(w.title), eager: true, src: 1200, cls: 'main' }) + '</div>' + views + '</figure>' +
     '<div class="info"><p class="kicker">' + esc(w.series[0] ? seriesName(w.series[0]) : '') + '</p><h1 class="display">' + esc(tl(w.title)) + '</h1>' +
-      (alt && alt !== tl(w.title) ? '<p class="sub" lang="' + (L === 'nl' ? 'en' : 'nl') + '">' + esc(alt) + '</p>' : '<p class="sub"></p>') +
       (w.note && tl(w.note) ? '<div class="prose" style="margin-bottom:22px"><p>' + esc(tl(w.note)).replace(/\n+/g, '</p><p>') + '</p></div>' : '') +
       (specs.length ? '<dl class="specs">' + specs.map(function (s) { return '<div><dt>' + s[0] + '</dt><dd>' + s[1] + '</dd></div>'; }).join('') + '</dl>' : '') +
       '<div id="buy">' + buyBox(w) + '</div></div></div>' +
@@ -423,7 +440,7 @@ R.commissions = function () {
       '<ul class="ticks">' + C.incl.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul></div></div>' +
     '<blockquote class="quote">' + C.quote + '</blockquote>' +
     '<section class="split block" id="begin"><div><h2 class="h2">' + C.formTitle + '</h2><p class="lede">' + C.formText + '</p>' +
-      '<p class="label" style="margin-top:34px">' + C.direct + '</p><p style="margin:0"><a href="' + c.whatsapp + '">WhatsApp ' + c.phone + '</a><br><a href="mailto:' + c.commissions + '">' + c.commissions + '</a><br><a href="' + c.instagram + '">@commissions_by_staaf</a></p></div>' +
+      '<p class="label" style="margin-top:34px">' + C.direct + '</p><p style="margin:0"><a href="' + c.whatsapp + '">WhatsApp ' + c.phone + '</a><br><a href="mailto:' + c.commissions + '">' + c.commissions + '</a><br><a href="' + c.instagramCommissions + '">@commissions_by_staaf</a></p></div>' +
       '<form class="ask" id="comform" style="margin:0"><label class="field"><span>' + T.name + '</span><input name="naam" required autocomplete="name"></label>' +
       '<label class="field"><span>' + C.what + '</span><select name="wat">' + C.whatOpts.map(function (o) { return '<option>' + o + '</option>'; }).join('') + '</select></label>' +
       '<label class="field"><span>' + C.fmt + '</span><select name="formaat">' + C.fmtOpts.map(function (o) { return '<option>' + o + '</option>'; }).join('') + '</select></label>' +
@@ -451,6 +468,76 @@ R.cart = function () {
 R.thanks = function () {
   CART = []; saveCart();
   return '<div style="max-width:40em"><p class="kicker">Galerie Staaf</p><h1 class="display">' + T.thanksTitle + '</h1><p class="lede">' + T.thanksText + '</p><a class="btn" href="' + url('home') + '">' + T.thanksBack + '</a></div>';
+};
+
+/* ---------- Voorwaarden, privacy en annuleren (wettelijk verplicht voor een webwinkel) ---------- */
+function legalWho() {
+  var c = DATA.contact;
+  return '<p>Staaf (David de Winter)<br>' + c.address.join('<br>') + '<br>' +
+    'KvK ' + c.kvk + ' · ' + (L === 'en' ? 'VAT' : 'btw') + ' ' + c.btw + '<br>' +
+    '<a href="mailto:' + c.email + '">' + c.email + '</a> · <a href="tel:' + c.tel + '">' + c.phone + '</a> · <a href="' + c.whatsapp + '">WhatsApp</a><br>' +
+    (L === 'en' ? 'Reachable by email, phone and WhatsApp. We usually reply the same day.' : 'Bereikbaar per mail, telefoon en WhatsApp. We antwoorden meestal dezelfde dag.') + '</p>';
+}
+var LEGAL = {
+  nl: {
+    terms: [
+      ['Wie verkoopt', null],
+      ['Prijzen', 'Alle prijzen zijn in euro en inclusief btw. Verzendkosten zie je in de winkelwagen voordat je betaalt.'],
+      ['Bestellen en betalen', 'De koop is rond zodra je via Mollie hebt betaald. Je krijgt dan een bevestiging per mail. Een origineel bestaat maar één keer. Wordt het toch dubbel verkocht, dan krijg je je geld binnen 14 dagen terug.'],
+      ['Levering', 'Je kiest bij het afrekenen: ophalen in de galerie, bezorgen in overleg of, bij losse prints, per post. We leveren zo snel mogelijk en uiterlijk binnen 30 dagen.'],
+      ['Bedenktijd', 'Je mag de koop binnen 14 dagen na ontvangst zonder reden annuleren. Dat doe je via <a href="' + url('withdraw') + '">Bestelling annuleren</a>, per mail of per brief. Daarna stuur je het werk binnen 14 dagen terug, of breng je het terug naar de galerie. Pak het goed in en lever het terug zoals je het kreeg. De kosten van terugsturen zijn voor jou. We betalen het aankoopbedrag en de oorspronkelijke verzendkosten binnen 14 dagen na je annulering terug. We mogen wachten tot het werk weer binnen is.'],
+      ['Schilderijen in opdracht', 'Een schilderij in opdracht maken we speciaal voor jou. Daarvoor geldt geen bedenktijd.'],
+      ['Klachten', 'Is er iets mis met je bestelling? Mail of bel ons. Je krijgt binnen 14 dagen een inhoudelijk antwoord. Je wettelijke rechten blijven altijd gelden.'],
+      ['Auteursrecht', 'Het auteursrecht op elk werk blijft bij Staaf. Met de koop krijg je het werk, niet het recht om het te kopiëren of te verspreiden.']
+    ],
+    privacy: [
+      ['Wat we bewaren', 'Als je iets koopt of een vraag stelt: je naam, e-mailadres, telefoonnummer (als je het invult), je adres (bij verzending) en wat je kocht of vroeg.'],
+      ['Waarvoor', 'Alleen om je bestelling te leveren, je vraag te beantwoorden en onze administratie te doen. We verkopen niets door en sturen je geen reclame zonder dat je erom vraagt.'],
+      ['Wie het nog meer ziet', 'Mollie (voor de betaling), Netlify (dat de site en de formulieren host) en Resend (dat de bevestigingsmails verstuurt). Zij verwerken je gegevens alleen voor ons.'],
+      ['Hoe lang', 'Gegevens van een bestelling bewaren we 7 jaar, omdat de belastingwet dat vraagt. Een vraag zonder bestelling verwijderen we binnen een jaar.'],
+      ['Cookies', 'De site gebruikt geen tracking-cookies. Je winkelwagen wordt alleen in je eigen browser bewaard.'],
+      ['Jouw rechten', 'Je mag altijd vragen welke gegevens we van je hebben, en ze laten aanpassen of verwijderen. Mail ons. Ben je het niet met ons eens, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.']
+    ]
+  },
+  en: {
+    terms: [
+      ['Who is selling', null],
+      ['Prices', 'All prices are in euros and include VAT. You see shipping costs in the cart before you pay.'],
+      ['Ordering and payment', 'The sale is final once you have paid through Mollie. You then receive a confirmation by email. An original exists only once. If it is sold twice by mistake, you get your money back within 14 days.'],
+      ['Delivery', 'You choose at checkout: collect at the gallery, delivery by arrangement or, for unframed prints, by post. We deliver as soon as possible and within 30 days at the latest.'],
+      ['Right of withdrawal', 'You may cancel the purchase without giving a reason within 14 days of receiving it. Use <a href="' + url('withdraw') + '">Cancel an order</a>, or email or write to us. Then return the work within 14 days, by post or to the gallery, packed well and in the state you received it. Return costs are yours. We refund the purchase price and the original shipping costs within 14 days of your cancellation. We may wait until the work is back.'],
+      ['Commissions', 'A commissioned painting is made specially for you. The right of withdrawal does not apply.'],
+      ['Complaints', 'Something wrong with your order? Email or call us. You will get a full answer within 14 days. Your statutory rights always apply.'],
+      ['Copyright', 'Copyright in every work stays with Staaf. Buying a work gives you the work, not the right to copy or distribute it.']
+    ],
+    privacy: [
+      ['What we keep', 'When you buy something or ask a question: your name, email address, phone number (if given), your address (for shipping) and what you bought or asked.'],
+      ['What for', 'Only to deliver your order, answer your question and keep our accounts. We do not sell anything on and send no advertising unless you ask for it.'],
+      ['Who else sees it', 'Mollie (payments), Netlify (hosts the site and its forms) and Resend (sends the confirmation emails). They process your data only on our behalf.'],
+      ['How long', 'Order details are kept for 7 years, as Dutch tax law requires. A question without an order is deleted within a year.'],
+      ['Cookies', 'The site uses no tracking cookies. Your cart is stored only in your own browser.'],
+      ['Your rights', 'You can always ask which data we hold about you, and have it corrected or deleted. Email us. If you disagree with us, you can complain to the Dutch Data Protection Authority (Autoriteit Persoonsgegevens).']
+    ]
+  }
+};
+function legalPage(key, title) {
+  return '<div class="legal"><p class="kicker">Galerie Staaf</p><h1 class="display">' + title + '</h1><div class="prose">' +
+    LEGAL[L][key].map(function (s) { return '<h2 class="h3">' + s[0] + '</h2>' + (s[1] ? '<p>' + s[1] + '</p>' : legalWho()); }).join('') + '</div></div>';
+}
+R.terms = function () { return legalPage('terms', T.legal.terms); };
+R.privacy = function () { return '<div class="legal"><p class="kicker">Galerie Staaf</p><h1 class="display">' + T.legal.privacy + '</h1><div class="prose">' + legalWho() +
+  LEGAL[L].privacy.map(function (s) { return '<h2 class="h3">' + s[0] + '</h2><p>' + s[1] + '</p>'; }).join('') + '</div></div>'; };
+R.withdraw = function () {
+  return '<div class="legal"><p class="kicker">Galerie Staaf</p><h1 class="display">' + T.legal.withdraw + '</h1><p class="lede">' + T.wdIntro + '</p>' +
+    '<form id="wdform" class="ask" style="max-width:32em">' +
+    '<label class="field"><span>' + T.name + '</span><input name="naam" required autocomplete="name"></label>' +
+    '<label class="field"><span>' + T.email + '</span><input name="email" type="email" required autocomplete="email"></label>' +
+    '<label class="field"><span>' + T.wdOrder + '</span><input name="bestelling" required></label>' +
+    '<label class="field"><span>' + T.wdDate + '</span><input name="datum" type="date"></label>' +
+    '<label class="field"><span>' + T.message + '</span><textarea name="bericht" rows="3"></textarea></label>' +
+    '<input name="bot" hidden tabindex="-1" autocomplete="off">' +
+    '<button class="btn" type="submit">' + T.wdSend + '</button><p class="msg" id="wdmsg" hidden></p></form>' +
+    '<p class="note" style="max-width:36em">' + T.wdNote + '</p>' + legalWho() + '</div>';
 };
 
 /* ---------- Winkelwagen-details ---------- */
@@ -562,7 +649,7 @@ function titleFor(r) {
   var base = 'Staaf';
   if (r.name === 'work') { var w = work(r.slug); if (w) return tl(w.title) + ' · ' + base; }
   if (r.name === 'print') { var p = printBy(r.slug); if (p) return 'Print ' + tl(p.title) + ' · ' + base; }
-  var names = { home: L === 'en' ? 'Paintings from Amsterdam' : 'Schilderijen uit Amsterdam', prints: T.printsTitle, commissions: COM[L].kick, about: T.aboutTitle, cart: T.cartTitle, thanks: T.thanksTitle };
+  var names = { home: L === 'en' ? 'Paintings from Amsterdam' : 'Schilderijen uit Amsterdam', prints: T.printsTitle, commissions: COM[L].kick, about: T.aboutTitle, cart: T.cartTitle, thanks: T.thanksTitle, terms: T.legal.terms, privacy: T.legal.privacy, withdraw: T.legal.withdraw };
   return r.name === 'home' ? base + ' · ' + names.home : names[r.name] + ' · ' + base;
 }
 
@@ -576,7 +663,7 @@ function refreshLive() {
     if (fresh !== key) {
       // alleen het raster en de teller verversen
       var tmp = document.createElement('div'); tmp.innerHTML = fresh;
-      ['.grid', '.count', '.empty'].forEach(function (s) { var a = $(s, $('#view')), b = $(s, tmp); if (a && b && a.outerHTML !== b.outerHTML) a.outerHTML = b.outerHTML; });
+      ['#werkgrid', '.count'].forEach(function (s) { var a = $(s, $('#view')), b = $(s, tmp); if (a && b && a.outerHTML !== b.outerHTML) a.outerHTML = b.outerHTML; });
     }
   } else if (r.name === 'work') {
     var w = work(r.slug), buy = $('#buy');
@@ -647,6 +734,15 @@ document.addEventListener('submit', function (e) {
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(fd).toString() })
       .then(function (r) { if (!r.ok) throw r; msg.className = 'msg'; msg.textContent = T.sent; msg.hidden = false; $$('.field, button', f).forEach(function (x) { x.hidden = true; }); })
       .catch(function () { msg.className = 'msg err'; msg.innerHTML = T.sendErr + ' <a href="mailto:' + DATA.contact.email + '">' + DATA.contact.email + '</a>'; msg.hidden = false; btn.disabled = false; btn.textContent = T.send; });
+  }
+  if (f.id === 'wdform') {
+    e.preventDefault();
+    var wd = new FormData(f), wb = $('button[type="submit"]', f), wm = $('#wdmsg');
+    wd.append('form-name', 'herroeping'); wd.append('taal', L);
+    wb.disabled = true; wb.textContent = T.sending;
+    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(wd).toString() })
+      .then(function (r) { if (!r.ok) throw r; wm.className = 'msg'; wm.textContent = T.wdDone; wm.hidden = false; $$('.field, button', f).forEach(function (x) { x.hidden = true; }); })
+      .catch(function () { wm.className = 'msg err'; wm.innerHTML = T.sendErr + ' <a href="mailto:' + DATA.contact.email + '">' + DATA.contact.email + '</a>'; wm.hidden = false; wb.disabled = false; wb.textContent = T.wdSend; });
   }
   if (f.id === 'comform') {
     e.preventDefault();

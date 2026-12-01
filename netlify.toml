@@ -12,6 +12,1159 @@
   to = "/.netlify/functions/beeld/:splat"
   status = 200
 
+# ---- Oude Squarespace-adressen naar de nieuwe site (301). Moet boven de vangregels hieronder staan. ----
+[[redirects]]
+  from = "/50-jaar-staaf-expo/20-cent"
+  to = "/werk/20-cent"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/abraham-me-reet"
+  to = "/werk/abraham-me-reet"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/afrid"
+  to = "/werk/afrid"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/alweer-again"
+  to = "/werk/alweer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/baby-ooievaar-baby-stork"
+  to = "/werk/baby-ooievaar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/beast"
+  to = "/werk/beest"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/betrapt"
+  to = "/werk/betrapt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/cadeautje"
+  to = "/werk/cadeautje"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/cadeautje-present"
+  to = "/werk/cadeautje"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/chinese-vis-chinese-fish"
+  to = "/werk/chinese-vis"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/circus"
+  to = "/werk/circus"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/dansfeest-en-een-tram-danceparty-and-a-tram"
+  to = "/werk/dansfeest-en-een-tram"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/eva"
+  to = "/werk/eva"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/goedemorgen-good-morning"
+  to = "/werk/goedemorgen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/golden-age-of-ballooning"
+  to = "/werk/golden-age-of-ballooning"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/hallucinatie"
+  to = "/werk/hallucinatie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/hallucinatie-hallucination"
+  to = "/werk/hallucinatie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/hand"
+  to = "/werk/hand"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/hehehe"
+  to = "/werk/hehehe"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/high"
+  to = "/werk/high"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/ik-mag-niet-klagen-i-cant-complain"
+  to = "/werk/ik-mag-niet-klagen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/is-dit-m"
+  to = "/werk/is-dit-m"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/italiaanse-picknick-italian-picnic"
+  to = "/werk/italiaanse-picknick"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/jeuk-itch-1"
+  to = "/werk/jeuk"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/lawine-avalange"
+  to = "/werk/lawine"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/luchtballon"
+  to = "/werk/luchtballon"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/moeilijk-feest"
+  to = "/werk/moeilijk-feest"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/moet-jij-zeggen-you-should-say-that"
+  to = "/werk/moet-jij-zeggen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/morphy-moet-nog-gefotografeerd"
+  to = "/werk/morphy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/mot-moth"
+  to = "/werk/mot"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/nog-n-mot-another-moth"
+  to = "/werk/nog-n-mot"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/oud-en-nieuw-old-and-new"
+  to = "/werk/oud-en-nieuw"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/spiegel"
+  to = "/werk/spiegel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/spiegel-mirror"
+  to = "/werk/spiegel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/spijt"
+  to = "/werk/spijt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/sprong-jump"
+  to = "/werk/sprong"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/squere-suere"
+  to = "/werk/squere"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/stil"
+  to = "/werk/stil"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/strik-bow"
+  to = "/werk/strik"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/surf"
+  to = "/werk/surf"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/surf-1"
+  to = "/werk/surf"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/tot-hier"
+  to = "/werk/tot-hier"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/trek-draught"
+  to = "/werk/trek"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/vissen"
+  to = "/werk/vissen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/vlieg-fly"
+  to = "/werk/vlieg"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/vocht-moisture"
+  to = "/werk/vocht"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/waar-was-je-where-were-you"
+  to = "/werk/waar-was-je"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/waterschade-water-damage"
+  to = "/werk/waterschade"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/wij-zijn-hier-nog-we-are-still-here"
+  to = "/werk/wij-zijn-hier-nog"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/worm-worm"
+  to = "/werk/worm"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/worstel-wrestle-struggle"
+  to = "/werk/worstel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/zo-niet-not-like-this"
+  to = "/werk/zo-niet"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/zondagmiddag"
+  to = "/werk/zondagmiddag"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mini-paintings/achter-het-raam-behind-the-window"
+  to = "/werk/achter"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/berenboom-bear-tree"
+  to = "/werk/berenboom"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/bffs"
+  to = "/werk/bffs"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/bloemgracht-raampoort"
+  to = "/werk/bloemgracht-raampoort"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/bloemstraat-half-8"
+  to = "/werk/bloemstraat-half-8"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/bluif"
+  to = "/werk/bluif"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/damrak-zeven-over-twaalf-damrak-half-past-seven"
+  to = "/werk/damrak-zeven-over-twaalf"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/de-meisjes-tegenover-kikkie-the-girls-across-from-kikkie"
+  to = "/werk/de-meisjes-tegenover-kikkie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/drie-amigos-three-amigos"
+  to = "/werk/drie-amigos"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/eten-food"
+  to = "/werk/eten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/helemaal-alleen-all-alone-1"
+  to = "/werk/helemaal-alleen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/ingepakte-wester"
+  to = "/werk/ingepakte-wester"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/jordanese-nijlgans-egyptian-goose-from-the-jordaan"
+  to = "/werk/jordanese-nijlgans"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/kauw-jackdaw"
+  to = "/werk/kauw"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/kop-van-jut-kop-van-jut"
+  to = "/werk/kop-van-jut"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/max-1-minuut"
+  to = "/werk/max-1-minuut"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/nu-al-pepernoten-dutch-ginger-nuts-already"
+  to = "/werk/nu-al-pepernoten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-fine-art-prints/bloemstraat-half-8-bloemstraat-half-past-seven"
+  to = "/prints/bloemstraat-half-8"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-fine-art-prints/maandag-monday"
+  to = "/prints/maandag"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paintings/golden-age-of-ballooning"
+  to = "/werk/golden-age-of-ballooning"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/postcards/ballon-balloon"
+  to = "/werk/ballon"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/postcards/jack"
+  to = "/werk/jack"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/author"
+  to = "/werk/author"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/cloudy"
+  to = "/werk/cloudy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/crawler"
+  to = "/werk/crawler"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/play"
+  to = "/werk/play"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/shake"
+  to = "/werk/shake"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/shy"
+  to = "/werk/shy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/surprise"
+  to = "/werk/surprise"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/tipsy"
+  to = "/werk/tipsy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/trial"
+  to = "/werk/trial"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/aiming"
+  to = "/werk/aiming"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/author"
+  to = "/werk/author"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/backwards"
+  to = "/werk/backwards"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/bam"
+  to = "/werk/bam"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/cloudy"
+  to = "/werk/cloudy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/crawler"
+  to = "/werk/crawler"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/eureka"
+  to = "/werk/eureka"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/finish"
+  to = "/werk/finish"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/gift"
+  to = "/werk/gift"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/play"
+  to = "/werk/play"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/ponder"
+  to = "/werk/ponder"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/science"
+  to = "/werk/science"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/shake"
+  to = "/werk/shake"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/shy"
+  to = "/werk/shy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/surprise"
+  to = "/werk/surprise"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/tipsy"
+  to = "/werk/tipsy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/trial"
+  to = "/werk/trial"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/ceci-nest-pas-un-chien"
+  to = "/werk/ceci-nest-pas-un-chien"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/doe-dan-opnieuw-fotograferen"
+  to = "/werk/doe-dan"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/eindelijk"
+  to = "/werk/eindelijk"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/geen-zin-meer"
+  to = "/werk/geen-zin"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/gelukt"
+  to = "/werk/gelukt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/hij-is-weer-weg"
+  to = "/werk/hij-is-weer-weg"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/hol"
+  to = "/werk/hol"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/ik-wist-het"
+  to = "/werk/ik-wist-het"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/lilith"
+  to = "/werk/lilith"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/nevel"
+  to = "/werk/nevel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/nou-en"
+  to = "/werk/nou-en"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/pascalle"
+  to = "/werk/pascalle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/show-22-ai"
+  to = "/werk/show-22-ai"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/squere-nog-opnieuw-fotograferen"
+  to = "/werk/squere"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/strek"
+  to = "/werk/strek"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/weg"
+  to = "/werk/weg"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/wie-had-dat-gedacht"
+  to = "/werk/wie-had-dat-gedacht"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo/*"
+  to = "/?reeks=staaf"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/50-jaar-staaf-expo"
+  to = "/?reeks=staaf"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs/*"
+  to = "/?reeks=snarfs"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs"
+  to = "/?reeks=snarfs"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1/*"
+  to = "/?reeks=snarfs"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/snarfs-1"
+  to = "/?reeks=snarfs"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation/*"
+  to = "/?reeks=temptation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/temptation"
+  to = "/?reeks=temptation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-1"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/*"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2018/*"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2018"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/adam-terrace-views-2018/*"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/adam-terrace-views-2018"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terraces/*"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terraces"
+  to = "https://toenwedaarzozaten.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prints-for-sale/*"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prints-for-sale"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shop/*"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shop"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/new-products/*"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/new-products"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prints-flatiron/*"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prints-flatiron"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-fine-art-prints/*"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mokum-in-oil-fine-art-prints"
+  to = "/prints"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/commissions/*"
+  to = "/opdrachten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/commissions"
+  to = "/opdrachten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about/*"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about-flatiron/*"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about-flatiron"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact/*"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-flatiron/*"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-flatiron"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/social/*"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/social"
+  to = "/over"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paintings/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paintings"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/oil/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/oil"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/oil-1/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/oil-1"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mini-paintings/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mini-paintings"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fruit-1/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fruit-1"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/type-1/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/type-1"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/postcards/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/postcards"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/new-york/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/new-york"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/videos/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/videos"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/video/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/video"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kindsday-events/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kindsday-events"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work-flatiron/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work-flatiron"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/new-page/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/new-page"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/test/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/test"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nog-een-test/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nog-een-test"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/underconstruction/*"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/underconstruction"
+  to = "/?reeks=alle"
+  status = 301
+  force = true
+
 # Pagina's die (nog) niet vooraf zijn opgebouwd, zoals nieuwe werken uit /beheer
 [[redirects]]
   from = "/en/*"

@@ -225,6 +225,12 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 .foot p{margin:0}
 .foot a{text-decoration-color:var(--line);text-underline-offset:3px}
 .foot-sig{width:200px;justify-self:end;align-self:end;opacity:.9}
+.foot .foot-legal{max-width:var(--w);margin:0 auto;padding:0 var(--gut) 40px;font:400 14px/1.6 var(--serif);color:var(--ink2)}
+.sold-head{margin:72px 0 24px;border-top:1px solid var(--line);padding-top:28px;max-width:40em}
+.sold-head .h3{margin:0 0 8px}
+.sold-head p{margin:0;color:var(--ink2)}
+.legal{max-width:44em}
+.legal .prose h2{margin:1.6em 0 .4em}
 
 @media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){

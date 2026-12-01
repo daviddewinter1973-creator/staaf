@@ -81,10 +81,13 @@ async function mails(site, p, items) {
       accent: '#ef6a1a', title: T('Dank je wel!', 'Thank you!'),
       intro: T(`Hoi ${esc(k.n)}, je betaling is binnen. Dit heb je gekocht:`, `Hi ${esc(k.n)}, your payment has been received. This is what you bought:`),
       rows, totalLabel: T('Betaald', 'Paid'), total,
-      blocks: [[T('Hoe nu verder', 'What happens next'), esc(how) + '. ' + T('We nemen binnen een paar dagen contact met je op om een moment af te spreken.', 'We will contact you within a few days to arrange a time.')]],
-      footer: T('Vragen? Beantwoord gewoon deze mail of bel/app 06 55 79 02 46.<br>Galerie Staaf, Bloemgracht 158, 1015 TT Amsterdam', 'Questions? Just reply to this email or call/WhatsApp +31 6 55 79 02 46.<br>Galerie Staaf, Bloemgracht 158, 1015 TT Amsterdam')
+      blocks: [[T('Hoe nu verder', 'What happens next'), esc(how) + '. ' + (ship === 'pickup' || ship === 'deliver'
+        ? T('We nemen binnen een paar dagen contact met je op om een moment af te spreken.', 'We will contact you within a few days to arrange a time.')
+        : T('We sturen je bestelling binnen een paar werkdagen op.', 'We will post your order within a few working days.'))],
+        [T('Bedenktijd', 'Right of withdrawal'), T(`Je hebt 14 dagen bedenktijd na ontvangst. Annuleren kan via <a href="${site}/annuleren">${site.replace(/^https?:\/\//, '')}/annuleren</a> of door deze mail te beantwoorden.`, `You have 14 days after receipt to change your mind. Cancel at <a href="${site}/en/cancel">${site.replace(/^https?:\/\//, '')}/en/cancel</a> or reply to this email.`)]],
+      footer: T('Vragen? Beantwoord gewoon deze mail of bel/app 06 55 79 02 46.<br>Staaf, Bloemgracht 158, 1015 TT Amsterdam · KvK 34248999 · btw NL001919872B29', 'Questions? Just reply to this email or call/WhatsApp +31 6 55 79 02 46.<br>Staaf, Bloemgracht 158, 1015 TT Amsterdam · KvK 34248999 · VAT NL001919872B29')
     }),
-    text: T(`Hoi ${k.n},\n\nJe betaling is binnen. Dit heb je gekocht:\n${lines.map(l => `${l.qty}x ${l.txt}`).join('\n')}\nBetaald: ${total}\n\n${how}. We nemen binnen een paar dagen contact met je op.\n\nGalerie Staaf, Bloemgracht 158, Amsterdam`,
+    text: T(`Hoi ${k.n},\n\nJe betaling is binnen. Dit heb je gekocht:\n${lines.map(l => `${l.qty}x ${l.txt}`).join('\n')}\nBetaald: ${total}\n\n${how}. We nemen binnen een paar dagen contact met je op.\n\nJe hebt 14 dagen bedenktijd na ontvangst. Annuleren: ${site}/annuleren of beantwoord deze mail.\n\nGalerie Staaf, Bloemgracht 158, Amsterdam · KvK 34248999 · btw NL001919872B29`,
       `Hi ${k.n},\n\nYour payment has been received. You bought:\n${lines.map(l => `${l.qty}x ${l.txt}`).join('\n')}\nPaid: ${total}\n\n${how}. We will contact you within a few days.\n\nGalerie Staaf, Bloemgracht 158, Amsterdam`)
   });
 }

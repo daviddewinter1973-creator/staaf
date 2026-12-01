@@ -34,24 +34,30 @@ def serve():
 
 data = json.load(open(os.path.join(ROOT, 'data.json')))
 P = {
-    'nl': {'home': '/', 'work': '/werk/', 'prints': '/prints', 'print': '/prints/', 'commissions': '/opdrachten', 'about': '/over', 'cart': '/winkelwagen', 'thanks': '/bedankt'},
-    'en': {'home': '/en/', 'work': '/en/work/', 'prints': '/en/prints', 'print': '/en/prints/', 'commissions': '/en/commissions', 'about': '/en/about', 'cart': '/en/cart', 'thanks': '/en/thanks'},
+    'nl': {'home': '/', 'work': '/werk/', 'prints': '/prints', 'print': '/prints/', 'commissions': '/opdrachten', 'about': '/over', 'cart': '/winkelwagen', 'thanks': '/bedankt', 'terms': '/voorwaarden', 'privacy': '/privacy', 'withdraw': '/annuleren'},
+    'en': {'home': '/en/', 'work': '/en/work/', 'prints': '/en/prints', 'print': '/en/prints/', 'commissions': '/en/commissions', 'about': '/en/about', 'cart': '/en/cart', 'thanks': '/en/thanks', 'terms': '/en/terms', 'privacy': '/en/privacy', 'withdraw': '/en/cancel'},
 }
 DESC = {
     'nl': {'home': 'Schilderijen van Staaf (David de Winter): Mokum in olie, 50 jaar Staaf, Temptation en Snarfs. Originelen, gesigneerde prints en schilderijen in opdracht. Galerie Staaf, Bloemgracht 158, Amsterdam.',
            'prints': 'Gesigneerde Baryta fine art prints van Staaf, in een oplage van 50 per formaat. Los of ingelijst.',
            'commissions': 'Laat een persoonlijk olieverfschilderij maken door Staaf: een stadsgezicht, je voordeur, een stilleven of een portret. Richtprijzen vanaf € 850.',
-           'about': 'Staaf is de schildersnaam van David de Winter. Atelier en galerie aan de Bloemgracht 158 in Amsterdam, sinds 2005.'},
+           'about': 'Staaf is de schildersnaam van David de Winter. Atelier en galerie aan de Bloemgracht 158 in Amsterdam, sinds 2005.',
+           'terms': 'Voorwaarden van Galerie Staaf: prijzen, levering, 14 dagen bedenktijd en klachten.',
+           'privacy': 'Hoe Galerie Staaf omgaat met je gegevens.',
+           'withdraw': 'Een bestelling bij Galerie Staaf annuleren binnen de bedenktijd van 14 dagen.'},
     'en': {'home': 'Paintings by Staaf (David de Winter): Mokum in oil, 50 years of Staaf, Temptation and Snarfs. Originals, signed prints and commissions. Galerie Staaf, Bloemgracht 158, Amsterdam.',
            'prints': 'Signed Baryta fine art prints by Staaf, in an edition of 50 per size. Unframed or framed.',
            'commissions': 'Commission a personal oil painting by Staaf: a cityscape, your front door, a still life or a portrait. Guide prices from € 850.',
-           'about': 'Staaf is the painter name of David de Winter. Studio and gallery at Bloemgracht 158, Amsterdam, since 2005.'},
+           'about': 'Staaf is the painter name of David de Winter. Studio and gallery at Bloemgracht 158, Amsterdam, since 2005.',
+           'terms': 'Terms of Galerie Staaf: prices, delivery, 14-day right of withdrawal and complaints.',
+           'privacy': 'How Galerie Staaf handles your data.',
+           'withdraw': 'Cancel an order from Galerie Staaf within the 14-day withdrawal period.'},
 }
 
 
 def routes():
     for lang in ('nl', 'en'):
-        for name in ('home', 'prints', 'commissions', 'about', 'cart', 'thanks'):
+        for name in ('home', 'prints', 'commissions', 'about', 'cart', 'thanks', 'terms', 'privacy', 'withdraw'):
             yield lang, name, None
         for w in data['works']:
             yield lang, 'work', w['slug']
