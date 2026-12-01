@@ -723,13 +723,13 @@
 
 [[redirects]]
   from = "/50-jaar-staaf-expo/*"
-  to = "/?reeks=staaf"
+  to = "/?reeks=ouder"
   status = 301
   force = true
 
 [[redirects]]
   from = "/50-jaar-staaf-expo"
-  to = "/?reeks=staaf"
+  to = "/?reeks=ouder"
   status = 301
   force = true
 
@@ -759,13 +759,13 @@
 
 [[redirects]]
   from = "/temptation/*"
-  to = "/?reeks=temptation"
+  to = "/?reeks=verleiding"
   status = 301
   force = true
 
 [[redirects]]
   from = "/temptation"
-  to = "/?reeks=temptation"
+  to = "/?reeks=verleiding"
   status = 301
   force = true
 

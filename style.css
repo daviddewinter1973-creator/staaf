@@ -258,3 +258,8 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
   .card .ph{padding:9%}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.seen{margin:0;display:grid;gap:6px;max-width:36em}
+.seen div{display:grid;grid-template-columns:7em 1fr;gap:12px}
+.seen dt{font:600 12px/1.6 var(--sans);letter-spacing:.08em;color:var(--ink2)}
+.seen dd{margin:0}
+.flabel{font:600 10.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-left:6px;align-self:center}

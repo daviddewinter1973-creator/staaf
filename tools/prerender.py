@@ -38,14 +38,14 @@ P = {
     'en': {'home': '/en/', 'work': '/en/work/', 'prints': '/en/prints', 'print': '/en/prints/', 'commissions': '/en/commissions', 'about': '/en/about', 'cart': '/en/cart', 'thanks': '/en/thanks', 'terms': '/en/terms', 'privacy': '/en/privacy', 'withdraw': '/en/cancel'},
 }
 DESC = {
-    'nl': {'home': 'Schilderijen van Staaf (David de Winter): Mokum in olie, 50 jaar Staaf, Temptation en Snarfs. Originelen, gesigneerde prints en schilderijen in opdracht. Galerie Staaf, Bloemgracht 158, Amsterdam.',
+    'nl': {'home': 'Schilderijen van Staaf (David de Winter): Mokum in olie, Amsterdam in olieverf, en ouder werk. Originelen, gesigneerde prints en schilderijen in opdracht. Galerie Staaf, Bloemgracht 158, Amsterdam.',
            'prints': 'Gesigneerde Baryta fine art prints van Staaf, in een oplage van 50 per formaat. Los of ingelijst.',
            'commissions': 'Laat een persoonlijk olieverfschilderij maken door Staaf: een stadsgezicht, je voordeur, een stilleven of een portret. Richtprijzen vanaf € 850.',
            'about': 'Staaf is de schildersnaam van David de Winter. Atelier en galerie aan de Bloemgracht 158 in Amsterdam, sinds 2005.',
            'terms': 'Voorwaarden van Galerie Staaf: prijzen, levering, 14 dagen bedenktijd en klachten.',
            'privacy': 'Hoe Galerie Staaf omgaat met je gegevens.',
            'withdraw': 'Een bestelling bij Galerie Staaf annuleren binnen de bedenktijd van 14 dagen.'},
-    'en': {'home': 'Paintings by Staaf (David de Winter): Mokum in oil, 50 years of Staaf, Temptation and Snarfs. Originals, signed prints and commissions. Galerie Staaf, Bloemgracht 158, Amsterdam.',
+    'en': {'home': 'Paintings by Staaf (David de Winter): Mokum in oil, Amsterdam in oil paint, and earlier work. Originals, signed prints and commissions. Galerie Staaf, Bloemgracht 158, Amsterdam.',
            'prints': 'Signed Baryta fine art prints by Staaf, in an edition of 50 per size. Unframed or framed.',
            'commissions': 'Commission a personal oil painting by Staaf: a cityscape, your front door, a still life or a portrait. Guide prices from € 850.',
            'about': 'Staaf is the painter name of David de Winter. Studio and gallery at Bloemgracht 158, Amsterdam, since 2005.',
