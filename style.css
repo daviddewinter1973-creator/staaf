@@ -52,7 +52,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 
 /* ---------- Opening ---------- */
 .hero{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,80px);align-items:center;margin-bottom:clamp(64px,9vw,120px)}
-.hero-art{margin:0;background:var(--wall);padding:clamp(18px,3.5vw,48px);display:grid;place-items:center}
+.hero-art{margin:0;background:#fff;padding:clamp(18px,3.5vw,48px);display:grid;place-items:center}
 .hero-art img{max-height:min(64vh,620px);width:auto;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
 .hero-art figcaption{font:italic 15px/1.5 var(--serif);color:var(--ink2);margin-top:18px;justify-self:start}
 .hero-art figcaption a{color:var(--ink)}
@@ -73,7 +73,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 /* ---------- Raster ---------- */
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:56px clamp(20px,2.6vw,40px)}
 .card{display:block;text-decoration:none}
-.card .ph{position:relative;aspect-ratio:4/5;background:var(--wall);display:grid;place-items:center;padding:12%;overflow:hidden}
+.card .ph{position:relative;aspect-ratio:4/5;background:#fff;display:grid;place-items:center;padding:12%;overflow:hidden}
 .card .ph img{max-width:100%;max-height:100%;width:auto;height:auto;box-shadow:0 10px 22px -14px rgba(0,0,0,.5);transition:transform .6s ease}
 @media (hover:hover){.card:hover .ph img{transform:scale(1.035)}}
 .card .tag{position:absolute;top:10px;left:10px}
@@ -90,7 +90,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 .crumb:hover{color:var(--ink)}
 .product{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,80px);align-items:start}
 .stage{margin:0}
-.stage .wall{background:var(--wall);display:grid;place-items:center;padding:clamp(16px,4vw,56px);min-height:min(70vh,640px)}
+.stage .wall{background:#fff;display:grid;place-items:center;padding:clamp(16px,4vw,56px);min-height:min(70vh,640px)}
 .stage .main{max-height:76vh;width:auto;cursor:zoom-in;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
 .views{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .views button{background:none;border:0;padding:0;width:72px}
@@ -150,7 +150,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 /* ---------- Doorverwijzingen ---------- */
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(80px,11vw,140px);border-top:1px solid var(--ink);padding-top:clamp(32px,4vw,48px)}
 .tile{text-decoration:none;display:block}
-.tile .ph{aspect-ratio:4/3;background:var(--wall);display:grid;place-items:center;overflow:hidden}
+.tile .ph{aspect-ratio:4/3;background:#fff;display:grid;place-items:center;overflow:hidden}
 .tile .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
 .tile:hover .ph img{transform:scale(1.03)}
 .tile .h3{margin-top:18px}
@@ -189,7 +189,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 /* ---------- Winkelwagen ---------- */
 .cart{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,72px);align-items:start}
 .line{display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
-.line .thumb{background:var(--wall);aspect-ratio:1;display:grid;place-items:center;padding:10px}
+.line .thumb{background:#fff;aspect-ratio:1;display:grid;place-items:center;padding:10px}
 .line .thumb img{max-height:100%;width:auto}
 .line h3{font:600 12.5px/1.35 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px}
 .line p{margin:0;font-size:15px;color:var(--ink2)}
@@ -267,7 +267,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 .card.tw .ph{aspect-ratio:1/1;padding:8%}
 .tw-views{display:flex;gap:10px;margin-top:12px}
 .tw-views a{display:block;width:96px;text-decoration:none;font:600 10px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
-.tw-views img{width:96px;height:96px;object-fit:cover;background:var(--wall);display:block;margin-bottom:6px}
+.tw-views img{width:96px;height:96px;object-fit:cover;background:#fff;display:block;margin-bottom:6px}
 .tw-book{margin:96px 0 24px;align-items:center}
 .boek-cover img{width:100%;height:auto;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
 .inkijk{display:flex;gap:16px;overflow-x:auto;padding:8px 0 18px;scroll-snap-type:x mandatory}

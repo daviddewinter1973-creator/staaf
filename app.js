@@ -37,14 +37,14 @@ var STR = {
     howGet: 'Hoe wil je het ontvangen?', pickup: 'Ophalen in de galerie', pickupSub: 'Bloemgracht 158, Amsterdam. We spreken samen een moment af.',
     deliver: 'Bezorgen', deliverSub: 'Een origineel of ingelijste print brengen we zelf of laten we vervoeren. Kosten en dag spreken we na de bestelling af.',
     post: 'Per post', you: 'Jouw gegevens', street: 'Straat en huisnummer', zip: 'Postcode', city: 'Plaats', country: 'Land',
-    pay: 'Afrekenen', paying: 'Even geduld…', payNote: 'Je betaalt veilig via Mollie met iDEAL, creditcard of Bancontact. Je hebt 14 dagen bedenktijd, zie de <a href="/voorwaarden">voorwaarden</a>.',
+    pay: 'Afrekenen', paying: 'Even geduld…', payNote: 'Je betaalt veilig via Mollie met iDEAL, creditcard, Apple Pay, PayPal, Bancontact of directe bankbetaling. Je hebt 14 dagen bedenktijd, zie de <a href="/voorwaarden">voorwaarden</a>.',
     unavailable: 'Niet meer beschikbaar',
-    thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen. Toch van gedachten veranderd? Je hebt 14 dagen bedenktijd: <a href="/annuleren">bestelling annuleren</a>.',
+    thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen.', thanksPickup: 'Je bestelling is binnen. We nemen binnen een paar dagen contact met je op om af te spreken wanneer je het komt ophalen, aan de Bloemgracht 158.', thanksDeliver: 'Je bestelling is binnen. We nemen binnen een paar dagen contact met je op om af te spreken wanneer we het bij je komen brengen.', thanksPost: 'Je bestelling is binnen. We sturen hem binnen een paar werkdagen op.',
     thanksBack: 'Terug naar het werk',
     aboutTitle: 'Over Staaf',
     seenTitle: 'Gezien bij',
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Overzichtstentoonstelling 50 jaar Staaf, Vrij Paleis'], ['2021', 'Boek Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Wekelijkse rubriek Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['sinds 2008', 'Open Ateliers Jordaan']],
-    olderWork: 'Ouder werk',
+    olderWork: 'Oudere reeksen',
     terms3: 'Liever in termijnen? Je kunt renteloos in termijnen betalen. Stel een vraag, dan regelen we het.',
     visit: 'Langskomen', whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
     soldHead: 'Al verkocht', soldIntro: 'Deze werken hebben een thuis gevonden. Iets in deze geest, maar dan van jou? Dat kan in opdracht.',
@@ -84,14 +84,14 @@ var STR = {
     howGet: 'How would you like to receive it?', pickup: 'Collect at the gallery', pickupSub: 'Bloemgracht 158, Amsterdam. We will agree on a time together.',
     deliver: 'Delivery', deliverSub: 'We deliver originals and framed prints ourselves or by art transport. Cost and day are agreed after your order.',
     post: 'By post', you: 'Your details', street: 'Street and number', zip: 'Postcode', city: 'City', country: 'Country',
-    pay: 'Checkout', paying: 'One moment…', payNote: 'Pay securely through Mollie with iDEAL, credit card or Bancontact. You have 14 days to change your mind, see the <a href="/en/terms">terms</a>.',
+    pay: 'Checkout', paying: 'One moment…', payNote: 'Pay securely through Mollie with iDEAL, credit card, Apple Pay, PayPal, Bancontact or direct bank payment. You have 14 days to change your mind, see the <a href="/en/terms">terms</a>.',
     unavailable: 'No longer available',
-    thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery. Changed your mind? You have 14 days: <a href="/en/cancel">cancel your order</a>.',
+    thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery.', thanksPickup: 'Your order is in. We will contact you within a few days to arrange when you can collect it at Bloemgracht 158.', thanksDeliver: 'Your order is in. We will contact you within a few days to arrange when we bring it to you.', thanksPost: 'Your order is in. We will post it within a few working days.',
     thanksBack: 'Back to the work',
     aboutTitle: 'About Staaf',
     seenTitle: 'Shown at',
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Retrospective 50 years of Staaf, Vrij Paleis'], ['2021', 'Book Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Weekly column Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['since 2008', 'Open Ateliers Jordaan']],
-    olderWork: 'Earlier work',
+    olderWork: 'Earlier series',
     terms3: 'Prefer to pay in instalments? You can pay interest-free in instalments. Ask us and we will arrange it.',
     visit: 'Visit', whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
     soldHead: 'Already sold', soldIntro: 'These works have found a home. Want something in this spirit, made for you? That is what commissions are for.',
@@ -161,6 +161,9 @@ function mergeLive() {
     if (!o) return w;
     var m = {}; for (var k in w) m[k] = w[k]; for (var j in o) m[j] = o[j];
     return m;
+  }).map(function (w) { // de reeks 'laag' is opgegaan in 'ouder' (eerder werk)
+    if (w.series && w.series.indexOf('laag') >= 0) { var c = {}; for (var k in w) c[k] = w[k]; c.series = w.series.map(function (s) { return s === 'laag' ? 'ouder' : s; }).filter(function (s, i, a) { return a.indexOf(s) === i; }); return c; }
+    return w;
   }).filter(function (w) { return !w.hidden; });
 }
 function work(slug) { return WORKS.filter(function (w) { return w.slug === slug; })[0]; }
@@ -265,7 +268,7 @@ R.home = function () {
   if (!f.status) list.sort(function (a, b) { return (forSale(b) ? 1 : 0) - (forSale(a) ? 1 : 0); });
   var ser = DATA.series.filter(function (s) { return s.id === f.reeks; })[0];
   var sl = '<div class="filters" role="group" aria-label="' + T.series + '">' +
-    DATA.series.map(function (s, i) { return (i === 1 ? '<span class="flabel">' + T.olderWork + ':</span>' : '') + '<a href="' + filterHref(s.id, f.status) + '"' + (f.reeks === s.id ? ' class="on" aria-current="true"' : '') + '>' + esc(tl(s)) + '</a>'; }).join('') +
+    DATA.series.map(function (s, i) { return (i === 2 ? '<span class="flabel">' + T.olderWork + ':</span>' : '') + '<a href="' + filterHref(s.id, f.status) + '"' + (f.reeks === s.id ? ' class="on" aria-current="true"' : '') + '>' + esc(tl(s)) + '</a>'; }).join('') +
     '<a href="' + filterHref('', f.status) + '"' + (!f.reeks ? ' class="on" aria-current="true"' : '') + '>' + T.allSeries + '</a></div>';
   var st = '<div class="filters" role="group" aria-label="Status">' +
     [['', T.all], ['te-koop', T.forSale], ['verkocht', T.sold]].map(function (x) {
@@ -519,7 +522,7 @@ R.twprint = function (r) {
     '<div class="product"><figure class="stage"><div class="wall tw-wall">' + twArt(p, 'main', true) + '</div>' +
       '<div class="tw-views"><a href="/img/tw/art/' + p.slug + '.webp" target="_blank" rel="noopener"><img src="/img/tw/thumb/' + p.slug + '-420.webp" alt=""><span>' + X.drawing + '</span></a>' +
       '<a href="/img/tw/frame/' + p.slug + '.webp" target="_blank" rel="noopener"><img src="/img/tw/frame/' + p.slug + '.webp" alt="" loading="lazy"><span>' + X.framed + '</span></a>' +
-      (k ? '<a href="/pdf/krant/' + k.slug + '.pdf" target="_blank" rel="noopener"><img src="/img/tw/krant/' + k.slug + '-440.webp" alt="" loading="lazy" style="object-position:top"><span>' + X.inPaper + '</span></a>' : '') + '</div></figure>' +
+      (k ? '<a href="/img/tw/krant/' + k.slug + '.webp" target="_blank" rel="noopener"><img src="/img/tw/krant/' + k.slug + '-440.webp" alt="" loading="lazy" style="object-position:top"><span>' + X.inPaper + '</span></a>' : '') + '</div></figure>' +
     '<div class="info"><p class="kicker">' + X.title + (p.xl ? ' · ' + X.xlEd : '') + '</p><h1 class="display">' + esc(p.title.nl) + '</h1><p class="sub">' + X.signed(p.edition) + '</p>' +
       '<dl class="specs"><div><dt>' + X.size + '</dt><dd>' + p.size + ', ' + X.image + ' ' + p.imageSize + '</dd></div><div><dt>' + X.paperL + '</dt><dd>' + X.paperV + '</dd></div><div><dt>' + X.printL + '</dt><dd>' + X.printV + '</dd></div></dl>' +
       '<div id="buy" data-tw="' + esc(p.slug) + '">' + twBuy(p) + '</div></div></div>' +
@@ -606,7 +609,9 @@ R.cart = function () {
 
 R.thanks = function () {
   CART = []; saveCart();
-  return '<div style="max-width:40em"><p class="kicker">Galerie Staaf</p><h1 class="display">' + T.thanksTitle + '</h1><p class="lede">' + T.thanksText + '</p><a class="btn" href="' + url('home') + '">' + T.thanksBack + '</a></div>';
+  var v = ''; try { v = new URLSearchParams(location.search).get('v') || ''; } catch (e) {}
+  var txt = v === 'pickup' ? T.thanksPickup : v === 'deliver' ? T.thanksDeliver : /^post/.test(v) ? T.thanksPost : T.thanksText;
+  return '<div style="max-width:40em"><p class="kicker">Galerie Staaf</p><h1 class="display">' + T.thanksTitle + '</h1><p class="lede">' + txt + '</p><a class="btn" href="' + url('home') + '">' + T.thanksBack + '</a></div>';
 };
 
 /* ---------- Voorwaarden, privacy en annuleren (wettelijk verplicht voor een webwinkel) ---------- */
@@ -916,7 +921,7 @@ document.addEventListener('submit', function (e) {
     if (SHIP === 'post-nl' || SHIP === 'deliver') customer.country = 'Nederland';
     pb.disabled = true; var label = pb.textContent; pb.textContent = T.paying; err.hidden = true;
     fetch('/.netlify/functions/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ items: CART, shipping: SHIP, customer: customer, lang: L, returnUrl: location.origin + url('thanks') }) })
+      body: JSON.stringify({ items: CART, shipping: SHIP, customer: customer, lang: L, returnUrl: location.origin + url('thanks') + '?v=' + encodeURIComponent(SHIP) }) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw j; return j; }); })
       .then(function (j) { location.href = j.checkoutUrl; })
       .catch(function (j) { err.textContent = (j && j.error) || 'Er ging iets mis.'; err.hidden = false; pb.disabled = false; pb.textContent = label; loadLive(); });
