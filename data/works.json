@@ -23,7 +23,11 @@
      "r": 0.7418,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Het uitzicht vanaf de stoep voor het atelier van Staaf. Letterlijk. Hij ziet het elke dag, maar op deze avond kleurde de lucht oranje boven de Raampoort. Dan moet je het een keer schilderen.",
+    "en": "The view from the pavement outside Staaf's studio. Literally. He sees it every day, but on this evening the sky turned orange above the Raampoort. Then you have to paint it once."
+   }
   },
   {
    "slug": "ingepakte-wester",
@@ -48,7 +52,11 @@
      "r": 0.8,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "De Westertoren is al miljoenen keren afgebeeld. Zo nog niet. Hij stond lang in de steigers en iedereen vond het lelijk. Staaf zag er een wolkenkrabber in, midden in de Jordaan. Over een paar jaar weet niemand meer dat het zo was. Daarom staat het hier.",
+    "en": "The Westertoren has been depicted millions of times. Never like this. It stood in scaffolding for a long time and everyone thought it was ugly. Staaf saw a skyscraper in the middle of the Jordaan. In a few years nobody will remember it looked like this. That is why it is here."
+   }
   },
   {
    "slug": "max-1-minuut",
@@ -97,7 +105,11 @@
      "r": 0.7502,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "Rood voor fietsers, bij het Max Euweplein. Ze stonden er al een tijdje, dus Staaf dacht: dit duurt vast niet lang meer. Vandaar de titel. En vandaar Max.",
+    "en": "Red light for cyclists, by the Max Euweplein. They had been waiting a while, so Staaf thought: this can't take much longer. Hence the title. And hence Max."
+   }
   },
   {
    "slug": "damrak-zeven-over-twaalf",
@@ -122,7 +134,11 @@
      "r": 0.7009,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "Een zo willekeurig mogelijk schilderij: een willekeurig tijdstip, een willekeurige plek, willekeurige mensen. Het werd zeven over twaalf op het Damrak. Staaf wilde weten hoe grof hij kon schilderen, met vlekken en losse streken, zonder dat je kwijtraakt wat er gebeurt. Het antwoord is 140 bij 200 centimeter.",
+    "en": "As random a painting as possible: a random time, a random place, random people. It became seven past twelve on the Damrak. Staaf wanted to find out how loosely he could paint, in patches and rough strokes, without losing what is going on. The answer is 140 by 200 centimetres."
+   }
   },
   {
    "slug": "berenboom",
@@ -147,7 +163,11 @@
      "r": 0.8015,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Aan de Bloemgracht woont een kunstenaar wiens huis vol knuffels en kerstlampjes zit. Inmiddels de bomen voor de deur ook. De een vindt het prachtig, de ander vindt dat het niet kan. De toerist maakt er een foto van.",
+    "en": "On the Bloemgracht lives an artist whose house is full of cuddly toys and fairy lights. By now, so are the trees outside. Some love it, others think it is too much. The tourists take a photo."
+   }
   },
   {
    "slug": "maandag",
@@ -196,7 +216,11 @@
      "r": 0.7502,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "Op de stoep van Huis Marseille aan de Keizersgracht is maandag vuilnisdag. De zakken staan al klaar, tegen een Amsterdammertje dat er niet om gevraagd heeft. Het zwarte plastic glimt alsof het er trots op is.",
+    "en": "Outside Huis Marseille on the Keizersgracht, Monday is rubbish day. The bags are already out, leaning on an Amsterdammertje bollard that never asked for it. The black plastic shines as if it were proud of it."
+   }
   },
   {
    "slug": "bloemstraat-half-8",
@@ -241,7 +265,11 @@
      "r": 0.7502,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "Drie ochtenden per week loopt Staaf hier om half acht, op weg terug van de sportschool. Zelfde tijd, zelfde straat, zelfde toren. En toch ziet het er elke keer anders uit. Deze keer grijs, met de lantaarns nog aan.",
+    "en": "Three mornings a week Staaf walks here at half past seven, on his way back from the gym. Same time, same street, same tower. And still it looks different every time. This time grey, with the street lamps still on."
+   }
   },
   {
    "slug": "de-meisjes-tegenover-kikkie",
@@ -266,7 +294,11 @@
      "r": 0.7485,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Kikkie is een kroeg. Staaf stond er buiten met mannen van zijn leeftijd te praten over de dingen waar mannen van die leeftijd over praten. Aan de overkant, bij de buren, zaten de meisjes. Het gras is altijd groener aan de overkant van de straat.",
+    "en": "Kikkie is a bar. Staaf stood outside with men his age, talking about the things men that age talk about. Across the street, at the neighbours, sat the girls. The grass is always greener on the other side of the street."
+   }
   },
   {
    "slug": "bluif",
@@ -315,7 +347,11 @@
      "r": 0.7502,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "Staaf wilde deze duif vastleggen en was bang dat hij weg zou vliegen. Dus dacht hij: blijf. Blijf plus duif is Bluif. Op het doek is hij gebleven.",
+    "en": "Staaf wanted to capture this pigeon and was afraid it would fly off. So he thought: stay. Stay plus pigeon is Stayngeon. On the canvas, it stayed."
+   }
   },
   {
    "slug": "eten",
@@ -340,7 +376,11 @@
      "r": 0.7082,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Wie zijn vuilnis te vroeg buiten zet, dekt de tafel. De meeuwen scheuren de zakken open, de duiven eten mee. Dat zie je overal in de stad. Hier bij de Montelbaanstoren.",
+    "en": "Put your rubbish out too early and you are laying the table. The gulls tear the bags open, the pigeons join in. You see it all over the city. This time by the Montelbaanstoren."
+   }
   },
   {
    "slug": "helemaal-alleen",
@@ -365,7 +405,11 @@
      "r": 0.7924,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Vroeg in de ochtend, een stille gracht. Staaf dacht dat hij helemaal alleen was. Toen kwam hij iemand tegen die vermoedelijk precies hetzelfde dacht.",
+    "en": "Early morning, a quiet canal. Staaf thought he was completely alone. Then he ran into someone who was probably thinking exactly the same."
+   }
   },
   {
    "slug": "nu-al-pepernoten",
@@ -418,7 +462,11 @@
      "r": 1.3333,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "De keuken van Staaf, precies zoals hij op dat moment was. Niets neergezet, niets verschoven. Tussen de olie en de pepermolens stond een pot pepernoten, terwijl het nog lang geen Sinterklaas was.",
+    "en": "Staaf's kitchen, exactly as it was at that moment. Nothing arranged, nothing moved. Between the oil and the pepper mills stood a jar of pepernoten, Dutch ginger nuts, while Sinterklaas was still months away."
+   }
   },
   {
    "slug": "kauw",
@@ -443,7 +491,11 @@
      "r": 0.7999,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Markt op de Lindengracht. Staaf stond in de rij voor koffie bij Saint Jean toen hij hem zag: een kauw op een fietsstuur, alsof hij er zelf op was komen fietsen. Zonnebrillen 15 euro.",
+    "en": "The market on the Lindengracht. Staaf was queueing for coffee at Saint Jean when he spotted it: a jackdaw on a handlebar, as if it had cycled there itself. Sunglasses 15 euros."
+   }
   },
   {
    "slug": "bffs",
@@ -468,7 +520,11 @@
      "r": 1.25,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Een toevallig moment. Toeristen die op een kademuurtje gaan zitten alsof de stad van hen is, en voor een middag is dat ook zo. Ze zagen eruit als beste vriendinnen. Vandaar de titel.",
+    "en": "A chance moment. Tourists sitting on a canal wall as if they own the city, and for one afternoon they do. They looked like best friends. Hence the title."
+   }
   },
   {
    "slug": "kop-van-jut",
@@ -517,7 +573,11 @@
      "r": 0.7502,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "Op zijn ochtendwandeling loopt Staaf hier het stadsgeluid uit en het natuurgeluid in. Het is maar een klein stukje. Vanaf dit punt zie je ook deze flats. De gebouwen zijn lelijk, het licht was mooi. Het licht won.",
+    "en": "On his morning walk, this is where Staaf leaves the sound of the city for the sound of nature. It is only a short stretch. From this spot you also see these flats. The buildings are ugly, the light was beautiful. The light won."
+   }
   },
   {
    "slug": "jordanese-nijlgans",
@@ -542,7 +602,11 @@
      "r": 1.25,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "Gezien vanaf zijn bootje bij het Westerdok, op weg de Jordaan uit. Een gans met een naam alsof hij uit Egypte komt, die gewoon in de gracht woont in plaats van in de Nijl. Waarschijnlijk een vaste bewoner. Je ziet ze hier veel.",
+    "en": "Seen from his boat near the Westerdok, on the way out of the Jordaan. A goose named as if it came from Egypt, living in the canal instead of the Nile. Probably a local. You see them a lot here."
+   }
   },
   {
    "slug": "citroen",
@@ -583,7 +647,11 @@
      "r": 1.0,
      "max": 1200
     }
-   ]
+   ],
+   "note": {
+    "nl": "Een snapshot uit de keuken van Staaf. Een halve citroen, een mesje, een prop keukenpapier. Niets neergelegd, niets verschoven. Zo lag het.",
+    "en": "A snapshot from Staaf's kitchen. Half a lemon, a knife, a crumpled kitchen towel. Nothing arranged, nothing moved. That is how it was."
+   }
   },
   {
    "slug": "drie-amigos",
@@ -608,7 +676,11 @@
      "r": 1.3426,
      "max": 2000
     }
-   ]
+   ],
+   "note": {
+    "nl": "De vreemde eend in deze reeks: niet in Amsterdam geschilderd, maar in Spanje. Drie Spaanse glasbakken die sprekend lijken op de oude Nederlandse. Bijna iedereen denkt dat ze in het Vondelpark staan. Vandaar amigo's, en vandaar dat ze er toch bij horen.",
+    "en": "The odd one out in this series: painted not in Amsterdam but in Spain. Three Spanish bottle banks that look just like the old Dutch ones. Almost everyone thinks they are in the Vondelpark. Hence amigos, and hence they belong here anyway."
+   }
   },
   {
    "slug": "abraham-me-reet",
