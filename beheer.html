@@ -142,7 +142,7 @@ function api(body) {
 }
 function all() {
   var base = DATA.works.concat(ST.extra || []);
-  return base.map(function (w) { var o = ST.works[w.slug] || {}, m = {}; for (var k in w) m[k] = w[k]; for (var j in o) m[j] = o[j]; m.extra = !DATA.works.some(function (d) { return d.slug === w.slug; }); if (m.series) m.series = m.series.map(function (s) { return s === 'laag' ? 'ouder' : s; }).filter(function (s, i, a) { return a.indexOf(s) === i; }); return m; });
+  return base.map(function (w) { var o = ST.works[w.slug] || {}, m = {}; for (var k in w) m[k] = w[k]; for (var j in o) m[j] = o[j]; m.extra = !DATA.works.some(function (d) { return d.slug === w.slug; }); if (m.series) m.series = m.series.map(function (s) { return s === 'laag' || s === 'kaalkopjes' ? 'ouder' : s; }).filter(function (s, i, a) { return a.indexOf(s) === i; }); return m; });
 }
 function cur(w) { var c = CH[w.slug] || {}, m = {}; for (var k in w) m[k] = w[k]; for (var j in c) m[j] = c[j]; return m; }
 function thumb(w) { var p = w.pics[0]; return (p.u || '/img/w/' + w.slug + '-0') + '-600.webp'; }
