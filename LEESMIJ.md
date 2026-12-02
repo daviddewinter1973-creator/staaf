@@ -7,6 +7,7 @@ Ga naar **/beheer** en log in met het beheerwachtwoord.
 - **Werken**: status (beschikbaar, gereserveerd, verkocht, niet te koop), prijs, titels, techniek, formaat, reeks, toelichting, verbergen.
 - **Prints**: voorraad per formaat en uitvoering. Zichtbaar op de site vanaf 10 of minder.
 - **Nieuw werk**: titel, gegevens en foto's. Staat direct online.
+- **Teksten**: de vaste teksten (homepage, Over Staaf, langskomen, uitleg per reeks). Leeg = standaardtekst uit `data/texts.json`.
 - **Verkopen**: betaalde bestellingen. Reserveringen en vragen staan in Netlify onder *Forms*.
 
 Een betaald origineel wordt vanzelf *verkocht*. Wie afrekent, houdt het werk 20 minuten vast,

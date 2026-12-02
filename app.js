@@ -9,8 +9,6 @@ var STR = {
   nl: {
     skip: 'Naar de inhoud', gallery: 'Galerie Staaf · Bloemgracht 158', other: 'English', cart: 'Winkelwagen',
     nav: ['Werk', 'Prints', 'In opdracht', 'Toen we daar zo zaten', 'Over Staaf'],
-    heroKick: 'Staaf · Mokum in olie', heroTitle: 'Amsterdam, in olieverf.',
-    heroLede: 'Straten, grachten en buren, geschilderd in het atelier aan de Bloemgracht 158. Daar hangen ze ook.',
     seeForSale: 'Bekijk wat te koop is', allSeries: 'Alle reeksen', commission: 'Schilderij in opdracht',
     work: 'Werk', all: 'Alles', forSale: 'Te koop', sold: 'Verkocht', reserved: 'Gereserveerd', notForSale: 'Niet te koop',
     works: function (n) { return n === 1 ? '1 werk' : n + ' werken'; }, none: 'Hier staat (nog) niets. Kies een andere reeks.',
@@ -44,18 +42,11 @@ var STR = {
     thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen. Toch van gedachten veranderd? Je hebt 14 dagen bedenktijd: <a href="/annuleren">bestelling annuleren</a>.',
     thanksBack: 'Terug naar het werk',
     aboutTitle: 'Over Staaf',
-    about: ['Toen corona de stad stillegde, ging Staaf wandelen. Lang, en vaak door straten waar niemand liep. Daar zag hij wat hij jarenlang was voorbijgelopen: vuilniszakken tegen een Amsterdammertje, een meisje op de fiets voor rood, een kauw op een fietsstuur.',
-      '“Ik ben gaan proberen die schoonheid heel precies vast te leggen, in olieverf.” Zo begon in 2020 Mokum in olie. Het is zijn meest realistische werk tot nu toe. Dat had niemand zien aankomen, hijzelf ook niet.',
-      'Daarvoor schilderde hij dertig jaar heel anders. Eerst een oranje mannetje in een geschilderd dagboek, dat Staaf heette en zijn naam doorgaf. Later kaalkopjes, verleidelijke vrouwen en doeken van wel tien lagen, waarin elke laag sporen achterlaat. Dat werk staat onder ouder werk.',
-      'Er loopt wel een lijn doorheen. Er sijpelt altijd een grapje in. “Ik vertel serieuze verhalen, maar wel altijd op een lichte toon.”',
-      'Overdag heet hij David de Winter. Hij was art director bij Ogilvy, Lowe en Young &amp; Rubicam en werkt nu als regisseur. Hij kijkt naar een straat zoals naar een shot.',
-      'Sinds 2005 zit hij aan de Bloemgracht 158, met uitzicht op de Westertoren. Dat was altijd zijn droom. Hij noemt zichzelf een mazzelaar. Daar valt wat voor te zeggen.'],
     seenTitle: 'Gezien bij',
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Overzichtstentoonstelling 50 jaar Staaf, Vrij Paleis'], ['2021', 'Boek Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Wekelijkse rubriek Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['sinds 2008', 'Open Ateliers Jordaan']],
     olderWork: 'Ouder werk',
     terms3: 'Liever in termijnen? Je kunt renteloos in termijnen betalen. Stel een vraag, dan regelen we het.',
-    visit: 'Langskomen', visitText: 'De galerie is geen winkel met vaste openingstijden. Stuur even een berichtje, dan spreken we een moment af.',
-    whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
+    visit: 'Langskomen', whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
     soldHead: 'Al verkocht', soldIntro: 'Deze werken hebben een thuis gevonden. Iets in deze geest, maar dan van jou? Dat kan in opdracht.',
     legal: { terms: 'Voorwaarden', privacy: 'Privacy', withdraw: 'Bestelling annuleren' },
     wdIntro: 'Je hebt 14 dagen bedenktijd vanaf de dag dat je je bestelling ontvangt. Wil je de koop annuleren? Vul dit formulier in. Je hoeft geen reden te geven. Je krijgt per mail een bevestiging.',
@@ -65,8 +56,6 @@ var STR = {
   en: {
     skip: 'Skip to content', gallery: 'Galerie Staaf · Bloemgracht 158', other: 'Nederlands', cart: 'Cart',
     nav: ['Work', 'Prints', 'Commissions', 'Toen we daar zo zaten', 'About'],
-    heroKick: 'Staaf · Mokum in oil', heroTitle: 'Amsterdam, in oil.',
-    heroLede: 'Streets, canals and neighbours, painted in the studio at Bloemgracht 158. That is where they hang, too.',
     seeForSale: 'See what is for sale', allSeries: 'All series', commission: 'Commission a painting',
     work: 'Work', all: 'All', forSale: 'For sale', sold: 'Sold', reserved: 'Reserved', notForSale: 'Not for sale',
     works: function (n) { return n === 1 ? '1 work' : n + ' works'; }, none: 'Nothing here (yet). Try another series.',
@@ -100,18 +89,11 @@ var STR = {
     thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery. Changed your mind? You have 14 days: <a href="/en/cancel">cancel your order</a>.',
     thanksBack: 'Back to the work',
     aboutTitle: 'About Staaf',
-    about: ['When covid brought the city to a standstill, Staaf went walking. Long walks, often through streets where nobody else was. There he saw what he had walked past for years: rubbish bags against an Amsterdammertje bollard, a girl on her bike at a red light, a jackdaw on a bicycle handlebar.',
-      '“I started trying to capture that beauty very precisely, in oil.” That is how Mokum in oil began, in 2020. It is his most realistic work so far. Nobody saw that coming, including him.',
-      'Before that, he painted very differently for thirty years. First an orange little man in a painted diary, called Staaf, who passed his name on. Later bald heads, seductive women and canvases of up to ten layers, each leaving traces. That work is under earlier work.',
-      'There is a thread running through it. A joke always seeps in. “I tell serious stories, but always with a light touch.”',
-      'By day he is David de Winter. He was an art director at Ogilvy, Lowe and Young &amp; Rubicam and now works as a director. He looks at a street the way he looks at a shot.',
-      'Since 2005 he has been on the Bloemgracht 158, looking out on the Westertoren. That was always his dream. He calls himself a lucky man. There is something to that.'],
     seenTitle: 'Shown at',
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Retrospective 50 years of Staaf, Vrij Paleis'], ['2021', 'Book Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Weekly column Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['since 2008', 'Open Ateliers Jordaan']],
     olderWork: 'Earlier work',
     terms3: 'Prefer to pay in instalments? You can pay interest-free in instalments. Ask us and we will arrange it.',
-    visit: 'Visit', visitText: 'The gallery is not a shop with fixed opening hours. Send a message and we will find a time.',
-    whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
+    visit: 'Visit', whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
     soldHead: 'Already sold', soldIntro: 'These works have found a home. Want something in this spirit, made for you? That is what commissions are for.',
     legal: { terms: 'Terms', privacy: 'Privacy', withdraw: 'Cancel an order' },
     wdIntro: 'You have 14 days to change your mind, counting from the day you receive your order. Want to cancel? Fill in this form. You do not need to give a reason. We will confirm by email.',
@@ -120,6 +102,10 @@ var STR = {
   }
 };
 var T = STR[L];
+// Vaste teksten: standaard uit data.json, aanpasbaar in /beheer (komt mee met /api/state).
+function override(k) { var o = LIVE && LIVE.texts && LIVE.texts[k]; return o && o[L] ? o[L] : ''; }
+function tx(k) { var d = DATA && DATA.texts && DATA.texts[k]; return override(k) || (d ? d[L] : ''); }
+function serIntro(s) { return override('reeks:' + s.id) || (s.intro ? tl(s.intro) : ''); }
 
 /* ---------- Adressen ---------- */
 var PATHS = {
@@ -291,14 +277,14 @@ R.home = function () {
     ['twdzz', DATA.contact.twdzz, '/img/twdzz.webp']
   ];
   return '<section class="hero">' +
-      '<div><p class="kicker">' + T.heroKick + '</p><h1 class="display">' + T.heroTitle + '</h1><p class="lede">' + T.heroLede + '</p>' +
+      '<div><p class="kicker">' + esc(tx('heroKick')) + '</p><h1 class="display">' + esc(tx('heroTitle')) + '</h1><p class="lede">' + esc(tx('heroLede')) + '</p>' +
       '<div class="links"><a class="textlink" href="' + filterHref(DATA.series[0].id, 'te-koop') + '">' + T.seeForSale + '</a><a class="textlink" href="' + url('commissions') + '">' + T.commission + '</a></div></div>' +
       '<figure class="hero-art"><a href="' + url('work', feat.slug) + '">' + img(feat, 0, '(max-width:860px) 90vw, 50vw', { alt: tl(feat.title), eager: true, src: 1200 }) + '</a>' +
       '<figcaption><a href="' + url('work', feat.slug) + '">' + esc(tl(feat.title)) + '</a>' + (feat.size ? ', ' + esc(feat.size) : '') + (forSale(feat) && feat.price ? '. ' + eur(feat.price) : '') + '</figcaption></figure>' +
     '</section>' +
     '<div class="section-head" id="werk"><div class="row"><h2 class="h2">' + (ser ? esc(tl(ser)) : T.work) + '</h2><span class="count">' + T.works(list.length) + '</span></div>' +
       '<div class="filterbar">' + sl + st + '</div></div>' +
-    (ser && ser.intro ? '<p class="series-intro">' + esc(tl(ser.intro)) + '</p>' : '') +
+    (ser && serIntro(ser) ? '<p class="series-intro">' + esc(serIntro(ser)) + '</p>' : '') +
     '<div id="werkgrid">' + grids(list, f) + '</div>' +
     '<section class="tiles">' + tiles.map(function (t, i) {
       return '<a class="tile" href="' + t[1] + '"><div class="ph"><img src="' + t[2] + '" alt="" loading="lazy" width="600" height="450"></div><h3 class="h3">' + T.tiles[i][0] + (i === 2 ? ' ↗' : '') + '</h3><p>' + T.tiles[i][1] + '</p></a>';
@@ -461,11 +447,11 @@ R.commissions = function () {
 
 R.about = function () {
   var c = DATA.contact;
-  return '<div class="split over"><div><p class="kicker">Staaf · David de Winter</p><h1 class="display">' + T.aboutTitle + '</h1><div class="prose">' + T.about.map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</div>' +
+  return '<div class="split over"><div><p class="kicker">Staaf · David de Winter</p><h1 class="display">' + T.aboutTitle + '</h1><div class="prose">' + tx('about').split(/\n\s*\n/).map(function (p) { return '<p>' + esc(p.trim()) + '</p>'; }).join('') + '</div>' +
       '<h2 class="h3" style="margin:34px 0 10px">' + T.seenTitle + '</h2><dl class="seen">' + T.seen.map(function (x) { return '<div><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>'; }).join('') + '</dl>' +
       '<div class="links" style="margin-top:28px"><a class="textlink" href="' + url('commissions') + '">' + T.commissionsLink + '</a><a class="textlink" href="https://www.daviddewinter.nl">' + T.directorLink + ' ↗</a></div></div>' +
       '<figure class="portrait"><img src="/img/david.webp" width="525" height="820" alt="' + (L === 'en' ? 'David de Winter, alias Staaf' : 'David de Winter, alias Staaf') + '" fetchpriority="high"></figure></div>' +
-    '<section class="split block mid"><div class="facts"><h2 class="h2">' + T.visit + '</h2><p class="lede">' + T.visitText + '</p>' +
+    '<section class="split block mid"><div class="facts"><h2 class="h2">' + T.visit + '</h2><p class="lede">' + esc(tx('visitText')) + '</p>' +
       '<p><span class="label">Galerie Staaf</span><br>' + c.address.join('<br>') + '</p>' +
       '<p><span class="label">Contact</span><br><a href="mailto:' + c.email + '">' + c.email + '</a><br><a href="tel:' + c.tel + '">' + c.phone + '</a> · <a href="' + c.whatsapp + '">' + T.whatsapp + '</a></p>' +
       '<p><a class="textlink" href="https://www.google.com/maps/dir/?api=1&destination=Bloemgracht+158+Amsterdam">' + T.route + ' ↗</a></p></div>' +
@@ -783,7 +769,11 @@ window.addEventListener('storage', function (e) { if (e.key === 'staaf-cart') { 
 /* ---------- Start ---------- */
 function loadLive() {
   return fetch('/api/state', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw r; return r.json(); })
-    .then(function (j) { LIVE = j; mergeLive(); refreshLive(); }).catch(function () {});
+    .then(function (j) {
+      LIVE = j; mergeLive();
+      var custom = j.texts && Object.keys(j.texts).some(function (k) { return j.texts[k][L]; });
+      if (custom && ROUTE && (ROUTE.name === 'home' || ROUTE.name === 'about')) render({ keepScroll: true }); else refreshLive();
+    }).catch(function () {});
 }
 fetch('/data.json').then(function (r) { return r.json(); }).then(function (d) {
   DATA = d; mergeLive(); chrome();
