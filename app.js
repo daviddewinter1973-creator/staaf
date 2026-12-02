@@ -469,7 +469,7 @@ R.about = function () {
       '<p><span class="label">Galerie Staaf</span><br>' + c.address.join('<br>') + '</p>' +
       '<p><span class="label">Contact</span><br><a href="mailto:' + c.email + '">' + c.email + '</a><br><a href="tel:' + c.tel + '">' + c.phone + '</a> · <a href="' + c.whatsapp + '">' + T.whatsapp + '</a></p>' +
       '<p><a class="textlink" href="https://www.google.com/maps/dir/?api=1&destination=Bloemgracht+158+Amsterdam">' + T.route + ' ↗</a></p></div>' +
-      '<div class="map"><iframe title="Bloemgracht 158" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=4.8775%2C52.3735%2C4.8875%2C52.3775&amp;layer=mapnik&amp;marker=52.37552%2C4.88250"></iframe></div></section>';
+      '<div class="map"><iframe title="Bloemgracht 158" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=4.8731%2C52.3723%2C4.8831%2C52.3763&amp;layer=mapnik&amp;marker=52.37427%2C4.87809"></iframe></div></section>';
 };
 
 R.cart = function () {
