@@ -79,6 +79,23 @@ export default async (req) => {
     return json(200, { ok: true, slug });
   }
 
+  if (body.action === 'texts') {
+    // Vaste teksten van de site. Leeg = terug naar de standaardtekst uit data.json.
+    const data = await loadData(site);
+    const basis = await getBasis();
+    const allowed = new Set([...Object.keys(data.texts || {}), ...data.series.map(s => 'reeks:' + s.id)]);
+    const next = {};
+    for (const [k, v] of Object.entries(body.texts || {})) {
+      if (!allowed.has(k) || !v || typeof v !== 'object') continue;
+      const o = {};
+      for (const l of ['nl', 'en']) { const t = String(v[l] || '').replace(/\r/g, '').trim().slice(0, 6000); if (t) o[l] = t; }
+      if (o.nl || o.en) next[k] = o;
+    }
+    basis.texts = next;
+    await saveBasis(basis);
+    return json(200, { ok: true, texts: next });
+  }
+
   if (body.action === 'remove') {
     const basis = await getBasis();
     basis.extra = basis.extra.filter(w => w.slug !== body.slug);

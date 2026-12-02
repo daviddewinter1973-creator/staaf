@@ -20,7 +20,7 @@ export async function loadData(origin) {
 export async function getBasis() {
   const b = await store().get('basis', { type: 'json' });
   return {
-    works: {}, extra: [], prints: null, printsAt: '1970-01-01T00:00:00.000Z',
+    works: {}, extra: [], prints: null, printsAt: '1970-01-01T00:00:00.000Z', texts: {},
     ...(b || {})
   };
 }
@@ -76,7 +76,7 @@ export async function currentState(origin, data) {
     const base = basis.prints && typeof basis.prints[p.slug] === 'number' ? basis.prints[p.slug] : p.stock;
     prints[p.slug] = Math.max(0, base - (soldPrints[p.slug] || 0));
   }
-  return { works, extra: basis.extra, prints, printsAt: basis.printsAt };
+  return { works, extra: basis.extra, prints, printsAt: basis.printsAt, texts: basis.texts || {} };
 }
 
 const EDITABLE = ['status', 'price', 'title', 'size', 'medium', 'series', 'hidden', 'note'];

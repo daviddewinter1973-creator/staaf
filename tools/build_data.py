@@ -49,5 +49,6 @@ data = {
         ]
     },
 }
+data['texts'] = json.load(open('data/texts.json'))
 json.dump(data, open('data.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('data.json', len(json.dumps(data)) // 1024, 'KB')
