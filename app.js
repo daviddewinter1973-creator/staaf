@@ -39,7 +39,7 @@ var STR = {
     post: 'Per post', you: 'Jouw gegevens', street: 'Straat en huisnummer', zip: 'Postcode', city: 'Plaats', country: 'Land',
     pay: 'Afrekenen', paying: 'Even geduld…', payNote: 'Je betaalt veilig via Mollie met iDEAL, creditcard, Apple Pay, PayPal, Bancontact of directe bankbetaling. Je hebt 14 dagen bedenktijd, zie de <a href="/voorwaarden">voorwaarden</a>.',
     unavailable: 'Niet meer beschikbaar',
-    thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen.',
+    thanksTitle: 'Dank je wel!', thanksText: 'Je bestelling is binnen. We nemen contact met je op over ophalen of bezorgen.', thanksPickup: 'Je bestelling is binnen. We nemen binnen een paar dagen contact met je op om af te spreken wanneer je het komt ophalen, aan de Bloemgracht 158.', thanksDeliver: 'Je bestelling is binnen. We nemen binnen een paar dagen contact met je op om af te spreken wanneer we het bij je komen brengen.', thanksPost: 'Je bestelling is binnen. We sturen hem binnen een paar werkdagen op.',
     thanksBack: 'Terug naar het werk',
     aboutTitle: 'Over Staaf',
     seenTitle: 'Gezien bij',
@@ -86,7 +86,7 @@ var STR = {
     post: 'By post', you: 'Your details', street: 'Street and number', zip: 'Postcode', city: 'City', country: 'Country',
     pay: 'Checkout', paying: 'One moment…', payNote: 'Pay securely through Mollie with iDEAL, credit card, Apple Pay, PayPal, Bancontact or direct bank payment. You have 14 days to change your mind, see the <a href="/en/terms">terms</a>.',
     unavailable: 'No longer available',
-    thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery.',
+    thanksTitle: 'Thank you!', thanksText: 'Your order is in. We will contact you about collection or delivery.', thanksPickup: 'Your order is in. We will contact you within a few days to arrange when you can collect it at Bloemgracht 158.', thanksDeliver: 'Your order is in. We will contact you within a few days to arrange when we bring it to you.', thanksPost: 'Your order is in. We will post it within a few working days.',
     thanksBack: 'Back to the work',
     aboutTitle: 'About Staaf',
     seenTitle: 'Shown at',
@@ -465,7 +465,9 @@ R.cart = function () {
 
 R.thanks = function () {
   CART = []; saveCart();
-  return '<div style="max-width:40em"><p class="kicker">Galerie Staaf</p><h1 class="display">' + T.thanksTitle + '</h1><p class="lede">' + T.thanksText + '</p><a class="btn" href="' + url('home') + '">' + T.thanksBack + '</a></div>';
+  var v = ''; try { v = new URLSearchParams(location.search).get('v') || ''; } catch (e) {}
+  var txt = v === 'pickup' ? T.thanksPickup : v === 'deliver' ? T.thanksDeliver : /^post/.test(v) ? T.thanksPost : T.thanksText;
+  return '<div style="max-width:40em"><p class="kicker">Galerie Staaf</p><h1 class="display">' + T.thanksTitle + '</h1><p class="lede">' + txt + '</p><a class="btn" href="' + url('home') + '">' + T.thanksBack + '</a></div>';
 };
 
 /* ---------- Voorwaarden, privacy en annuleren (wettelijk verplicht voor een webwinkel) ---------- */
@@ -757,7 +759,7 @@ document.addEventListener('submit', function (e) {
     if (SHIP === 'post-nl' || SHIP === 'deliver') customer.country = 'Nederland';
     pb.disabled = true; var label = pb.textContent; pb.textContent = T.paying; err.hidden = true;
     fetch('/.netlify/functions/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ items: CART, shipping: SHIP, customer: customer, lang: L, returnUrl: location.origin + url('thanks') }) })
+      body: JSON.stringify({ items: CART, shipping: SHIP, customer: customer, lang: L, returnUrl: location.origin + url('thanks') + '?v=' + encodeURIComponent(SHIP) }) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw j; return j; }); })
       .then(function (j) { location.href = j.checkoutUrl; })
       .catch(function (j) { err.textContent = (j && j.error) || 'Er ging iets mis.'; err.hidden = false; pb.disabled = false; pb.textContent = label; loadLive(); });
