@@ -254,7 +254,7 @@ $('#save').onclick = function () {
 function drawPrints() {
   $('#prints').innerHTML = '<table><tbody>' + DATA.prints.map(function (p) {
     var k = p.slug, n = k in PCH ? PCH[k] : ST.prints[k];
-    return '<tr class="' + (k in PCH ? 'changed' : '') + '"><td><img src="/img/w/print-' + p.slug + '-0-600.webp" alt=""></td><td><div class="t">' + esc(p.title.nl) + '</div><div class="s">Oplage ' + p.edition + ', alle formaten en uitvoeringen samen</div></td><td style="width:140px"><input class="num" type="number" min="0" data-pk="' + k + '" value="' + n + '"></td></tr>';
+    return '<tr class="' + (k in PCH ? 'changed' : '') + '"><td><img src="' + (p.book ? '/img/tw/boek.webp' : p.tw ? '/img/tw/thumb/' + p.slug + '-420.webp' : '/img/w/print-' + p.slug + '-0-600.webp') + '" alt=""></td><td><div class="t">' + esc(p.title.nl) + (p.tw && !p.book ? ' <span class="note">(Toen we daar zo zaten' + (p.xl ? ', XL' : '') + ')</span>' : '') + '</div><div class="s">' + (p.book ? 'Voorraad boeken' : 'Oplage ' + p.edition + ', ' + (p.tw ? 'passe-partout en ingelijst samen' : 'alle formaten en uitvoeringen samen')) + '</div></td><td style="width:140px"><input class="num" type="number" min="0" data-pk="' + k + '" value="' + n + '"></td></tr>';
   }).join('') + '</tbody></table>';
 }
 function drawSales() {

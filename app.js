@@ -109,14 +109,14 @@ function serIntro(s) { return override('reeks:' + s.id) || (s.intro ? tl(s.intro
 
 /* ---------- Adressen ---------- */
 var PATHS = {
-  nl: { home: '/', work: '/werk/', prints: '/prints', print: '/prints/', commissions: '/opdrachten', about: '/over', cart: '/winkelwagen', thanks: '/bedankt', terms: '/voorwaarden', privacy: '/privacy', withdraw: '/annuleren' },
-  en: { home: '/en/', work: '/en/work/', prints: '/en/prints', print: '/en/prints/', commissions: '/en/commissions', about: '/en/about', cart: '/en/cart', thanks: '/en/thanks', terms: '/en/terms', privacy: '/en/privacy', withdraw: '/en/cancel' }
+  nl: { home: '/', work: '/werk/', prints: '/prints', print: '/prints/', commissions: '/opdrachten', about: '/over', cart: '/winkelwagen', thanks: '/bedankt', terms: '/voorwaarden', privacy: '/privacy', withdraw: '/annuleren', tw: '/toen-we-daar-zo-zaten', twprint: '/toen-we-daar-zo-zaten/' },
+  en: { home: '/en/', work: '/en/work/', prints: '/en/prints', print: '/en/prints/', commissions: '/en/commissions', about: '/en/about', cart: '/en/cart', thanks: '/en/thanks', terms: '/en/terms', privacy: '/en/privacy', withdraw: '/en/cancel', tw: '/en/toen-we-daar-zo-zaten', twprint: '/en/toen-we-daar-zo-zaten/' }
 };
 function url(name, slug, lang) { var p = PATHS[lang || L][name]; return slug ? p + slug : p; }
 function parse(path) {
   path = path.replace(/\/+$/, '') || '/';
   var P = PATHS[L];
-  var keys = ['work', 'print'];
+  var keys = ['work', 'print', 'twprint'];
   for (var i = 0; i < keys.length; i++) {
     var pre = P[keys[i]];
     if (path.indexOf(pre) === 0 && path.length > pre.length) return { name: keys[i], slug: decodeURIComponent(path.slice(pre.length)) };
@@ -134,6 +134,7 @@ function eur(c) { var v = c / 100; return '€ ' + v.toLocaleString(L === 'en' 
 function tl(o) { return o ? (o[L] || o.nl) : ''; }
 var SIZES = [600, 1200, 2000];
 function pic(item, n, size, isPrint) {
+  if (item.tw) return item.book ? '/img/tw/boek.webp' : '/img/tw/thumb/' + item.slug + '-420.webp';
   var p = item.pics[n] || item.pics[0];
   var base = p.u || '/img/w/' + (isPrint ? 'print-' : '') + item.slug + '-' + n;
   return base + '-' + Math.min(size, p.max) + '.webp';
@@ -197,9 +198,8 @@ function chrome() {
   var tb = $('.topbar-link[data-nav="about"]'); tb.textContent = T.gallery; tb.href = url('about');
   var cl = $('.cart-link'); cl.firstChild.nodeValue = T.cart; cl.href = url('cart');
   $('.logo').href = url('home');
-  var navs = $$('.nav a'), names = ['home', 'prints', 'commissions', null, 'about'];
+  var navs = $$('.nav a'), names = ['home', 'prints', 'commissions', 'tw', 'about'];
   navs.forEach(function (a, i) { a.textContent = T.nav[i]; if (names[i]) a.href = url(names[i]); });
-  $('.nav a.ext').href = DATA ? DATA.contact.twdzz : $('.nav a.ext').href;
   var lab = $$('.foot .label'); if (L === 'en' && lab.length) { lab[2].textContent = 'Follow'; }
   $$('.foot-legal [data-legal]').forEach(function (a) { var k = a.dataset.legal; a.textContent = T.legal[k]; a.href = url(k); });
 }
@@ -211,7 +211,7 @@ function langLink(r) {
   a.href = href;
 }
 function setNav(name) {
-  var map = { work: 'home', print: 'prints', thanks: 'cart' };
+  var map = { work: 'home', print: 'prints', thanks: 'cart', twprint: 'tw' };
   var cur = map[name] || name;
   $$('[data-nav]').forEach(function (a) { a.classList.toggle('active', a.dataset.nav === cur); });
 }
@@ -274,7 +274,7 @@ R.home = function () {
   var tiles = [
     ['prints', url('prints'), '/img/w/print-' + DATA.prints[0].slug + '-0-1200.webp'],
     ['commissions', url('commissions'), '/img/opdracht/c01.webp'],
-    ['twdzz', DATA.contact.twdzz, '/img/twdzz.webp']
+    ['twdzz', url('tw'), '/img/twdzz.webp']
   ];
   return '<section class="hero">' +
       '<div><p class="kicker">' + esc(tx('heroKick')) + '</p><h1 class="display">' + esc(tx('heroTitle')) + '</h1><p class="lede">' + esc(tx('heroLede')) + '</p>' +
@@ -287,7 +287,7 @@ R.home = function () {
     (ser && serIntro(ser) ? '<p class="series-intro">' + esc(serIntro(ser)) + '</p>' : '') +
     '<div id="werkgrid">' + grids(list, f) + '</div>' +
     '<section class="tiles">' + tiles.map(function (t, i) {
-      return '<a class="tile" href="' + t[1] + '"><div class="ph"><img src="' + t[2] + '" alt="" loading="lazy" width="600" height="450"></div><h3 class="h3">' + T.tiles[i][0] + (i === 2 ? ' ↗' : '') + '</h3><p>' + T.tiles[i][1] + '</p></a>';
+      return '<a class="tile" href="' + t[1] + '"><div class="ph"><img src="' + t[2] + '" alt="" loading="lazy" width="600" height="450"></div><h3 class="h3">' + T.tiles[i][0] + '</h3><p>' + T.tiles[i][1] + '</p></a>';
     }).join('') + '</section>';
 };
 
@@ -341,7 +341,7 @@ R.work = function (r) {
 
 R.prints = function () {
   return '<section class="hero" style="margin-bottom:56px"><div><p class="kicker">' + T.printsKick + '</p><h1 class="display">' + T.printsTitle + '</h1><p class="lede">' + T.printsLede + '</p></div><div></div></section>' +
-    '<div class="grid" style="grid-template-columns:repeat(3,1fr)">' + DATA.prints.map(function (p) {
+    '<div class="grid" style="grid-template-columns:repeat(3,1fr)">' + DATA.prints.filter(function (p) { return !p.tw; }).map(function (p) {
       var min = Math.min.apply(null, p.variants.map(function (v) { return v.price; }));
       var out = stock(p.slug) <= 0;
       return '<a class="card" href="' + url('print', p.slug) + '"><div class="ph">' + img(p, 0, '(max-width:860px) 46vw, 30vw', { alt: tl(p.title), print: true, src: 1200 }) + (out ? '<span class="tag">' + T.soldOut + '</span>' : '') + '</div>' +
@@ -385,6 +385,147 @@ R.print = function (r) {
     '<div id="buy" data-print="' + esc(p.slug) + '">' + printBuy(p) + '</div>' +
     (orig ? '<p class="note">' + (forSale(orig) ? T.originalAvail : T.originalSold) + ': <a href="' + url('work', orig.slug) + '">' + T.viewOriginal + '</a>.</p>' : '') +
     '</div></div>';
+};
+
+/* ---------- Toen we daar zo zaten ---------- */
+var TWX = {
+  nl: {
+    kick: 'Gesigneerde fine art prints', title: 'Toen we daar zo zaten',
+    lede: 'Een jaar lang tekende Staaf elke week zijn uitzicht vanaf een Amsterdams terras, en schreef Rogier Cornelisse op wat hij zag, rook en hoorde. Het stond elke vrijdag in PS van Het Parool. Elke tekening is er als gesigneerde print in een kleine oplage, met passe-partout of ingelijst achter museumglas.',
+    seePrints: function (n) { return 'Bekijk de ' + n + ' prints'; }, book: 'Het boek', paper: 'De krant', makers: 'De makers',
+    prints: 'De prints', all: 'Alle', xlEd: 'XL-editie', alsoXL: function (t, a, n) { return t + '. Ook als <a href="' + a + '">XL-editie van 90 × 90 cm</a>, oplage ' + n + '.'; },
+    from: 'vanaf', soldOut: 'Uitverkocht', left: function (n) { return 'Nog ' + n; },
+    signed: function (n) { return 'Gesigneerde print, oplage ' + n; },
+    size: 'Formaat', image: 'beeld', paperL: 'Papier', paperV: 'Hahnemühle Photo Rag, 310 gram', printL: 'Druk', printV: 'Kleurvaste fine art print, gesigneerd',
+    finish: 'Uitvoering', mount: 'Met passe-partout', mountSub: 'Klaar om in te lijsten', framed: 'Ingelijst', framedSub: 'Zwarte houten lijst, museumglas',
+    drawing: 'Tekening', inPaper: 'De krant', leftOf: function (n, e) { return 'Nog ' + n + ' van de ' + e; },
+    shipXL: 'Te groot voor de post: ophalen in de galerie, of bezorgen in Amsterdam in overleg.',
+    ship: function (a, b) { return 'Verzending in Nederland ' + a + ', ingelijst ' + b + ' (stevig verpakt). Gratis ophalen in de galerie.'; },
+    paperKick: 'PS van Het Parool', paperQuote: function (t) { return 'Zo stond ' + t + ' in de krant: de tekening van Staaf, met het verhaal van Rogier Cornelisse ernaast.'; },
+    readPdf: 'Lees de krantenpagina (pdf)', sameSize: 'Ook in dit formaat', allPrints: 'Alle prints',
+    bookTitle: 'Alle 52 verhalen en tekeningen',
+    bookText: ['Kunstenaar David (Staaf) de Winter en schrijver Rogier Cornelisse maakten een serie portretten, in woord en beeld, vanaf de mooiste terrassen van Amsterdam. Van Abina tot Zouk, van de Oudezijds tot de Nieuwendammerdijk en van P.King tot De Hoek.', 'De tekeningen en de teksten stonden een jaar lang iedere week in bijlage PS van Het Parool en zijn nu gebundeld in één boek.'],
+    bookSpecs: '116 pagina’s, 25 × 25 cm, gebonden.', browse: 'Blader door het boek',
+    paperText: 'Elke vrijdag een terras: een tekening van Staaf en een verhaal van Rogier. Klik op een pagina om de krant als pdf te openen.',
+    makersText: ['David de Winter (1973) en Rogier Cornelisse (1975) kennen elkaar uit de reclame. Al meer dan tien jaar werken ze samen als creatief team, het liefst op een Amsterdams terras.', 'Op een van die terrassen ontstond het idee voor Toen we daar zo zaten. David tekent, onder zijn pseudoniem Staaf, zijn uitzicht vanaf het terras. Rogier schrijft op wat hij ziet, ruikt, hoort, voelt en zich herinnert. Een jaar lang verscheen het elke vrijdag in PS van Het Parool.', 'Cornelisse is schrijver en dichter, en doceert Creative Writing aan de Willem de Kooning Academie in Rotterdam.'],
+    months: ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
+    mountShort: 'met passe-partout', framedShort: 'ingelijst', bookLine: 'Boek'
+  },
+  en: {
+    kick: 'Signed fine art prints', title: 'Toen we daar zo zaten',
+    lede: 'For a year, Staaf drew the view from an Amsterdam terrace every week, and Rogier Cornelisse wrote down what he saw, smelled and heard. It ran every Friday in PS, the weekend supplement of Het Parool. Every drawing is available as a signed print in a small edition, with a mount or framed behind museum glass.',
+    seePrints: function (n) { return 'See all ' + n + ' prints'; }, book: 'The book', paper: 'The newspaper', makers: 'The makers',
+    prints: 'The prints', all: 'All', xlEd: 'XL edition', alsoXL: function (t, a, n) { return t + '. Also as an <a href="' + a + '">XL edition of 90 × 90 cm</a>, edition of ' + n + '.'; },
+    from: 'from', soldOut: 'Sold out', left: function (n) { return n + ' left'; },
+    signed: function (n) { return 'Signed print, edition of ' + n; },
+    size: 'Size', image: 'image', paperL: 'Paper', paperV: 'Hahnemühle Photo Rag, 310 gsm', printL: 'Print', printV: 'Archival fine art print, signed',
+    finish: 'Finish', mount: 'With mount', mountSub: 'Ready to frame', framed: 'Framed', framedSub: 'Black wooden frame, museum glass',
+    drawing: 'Drawing', inPaper: 'Newspaper', leftOf: function (n, e) { return n + ' of ' + e + ' left'; },
+    shipXL: 'Too large for the post: collect at the gallery, or delivery in Amsterdam by arrangement.',
+    ship: function (a, b) { return 'Shipping within the Netherlands ' + a + ', framed ' + b + ' (packed securely). Free collection at the gallery.'; },
+    paperKick: 'PS, Het Parool', paperQuote: function (t) { return 'This is how ' + t + ' appeared in the paper: Staaf’s drawing, with Rogier Cornelisse’s story beside it.'; },
+    readPdf: 'Read the newspaper page (pdf)', sameSize: 'Also in this size', allPrints: 'All prints',
+    bookTitle: 'All 52 stories and drawings',
+    bookText: ['Artist David (Staaf) de Winter and writer Rogier Cornelisse made a series of portraits, in words and pictures, from the finest terraces in Amsterdam. From Abina to Zouk, from the Oudezijds to the Nieuwendammerdijk.', 'The drawings and stories ran every week for a year in PS, the supplement of Het Parool, and are now collected in one book. The text is in Dutch.'],
+    bookSpecs: '116 pages, 25 × 25 cm, hardcover.', browse: 'Browse the book',
+    paperText: 'A terrace every Friday: a drawing by Staaf and a story by Rogier. Click a page to open the newspaper as a pdf.',
+    makersText: ['David de Winter (1973) and Rogier Cornelisse (1975) know each other from advertising. For more than ten years they have worked together as a creative team, preferably on an Amsterdam terrace.', 'On one of those terraces the idea for Toen we daar zo zaten was born. David, under his pseudonym Staaf, draws the view from the terrace. Rogier writes down what he sees, smells, hears, feels and remembers. For a year it appeared every Friday in PS, Het Parool.', 'Cornelisse is a writer and poet, and teaches Creative Writing at the Willem de Kooning Academy in Rotterdam.'],
+    months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    mountShort: 'with mount', framedShort: 'framed', bookLine: 'Book'
+  }
+};
+function twPrints() { return DATA.prints.filter(function (p) { return p.tw && !p.book; }); }
+function twBook() { return DATA.prints.filter(function (p) { return p.book; })[0]; }
+function twSize(p) { return p.xl ? 'xl' : p.size.indexOf('23') === 0 ? 'klein' : 'groot'; }
+function twDate(d) { return d ? +d.slice(6, 8) + ' ' + TWX[L].months[+d.slice(4, 6) - 1] + ' ' + d.slice(0, 4) : ''; }
+function twKrant(p) { return p.krant ? DATA.twdzz.krant.filter(function (k) { return k.slug === p.krant; })[0] : null; }
+function twArt(p, cls, eager) {
+  return '<img' + (cls ? ' class="' + cls + '"' : '') + ' src="/img/tw/art/' + p.slug + '-1000.webp" srcset="/img/tw/thumb/' + p.slug + '.webp 700w, /img/tw/art/' + p.slug + '-1000.webp 1000w, /img/tw/art/' + p.slug + '.webp ' + (p.artW || 2000) + 'w" sizes="(max-width:860px) 92vw, 54vw" width="1000" height="1000" alt="' + esc(p.title.nl) + ', tekening van Staaf"' + (eager ? ' fetchpriority="high"' : ' loading="lazy"') + '>';
+}
+function twTag(p) {
+  var n = stock(p.slug), X = TWX[L];
+  if (n <= 0) return '<span class="tag">' + X.soldOut + '</span>';
+  if (n <= 10) return '<span class="tag">' + X.left(n) + '</span>';
+  if (p.xl) return '<span class="tag">XL</span>';
+  return '';
+}
+function twCard(p, i) {
+  var min = Math.min.apply(null, p.variants.map(function (v) { return v.price; }));
+  return '<a class="card tw" href="' + url('twprint', p.slug) + '"><div class="ph"><img src="/img/tw/thumb/' + p.slug + '-420.webp" srcset="/img/tw/thumb/' + p.slug + '-420.webp 420w, /img/tw/thumb/' + p.slug + '.webp 700w" sizes="(max-width:860px) 46vw, 23vw" width="420" height="420" alt="' + esc(p.title.nl) + '"' + (i > 3 ? ' loading="lazy"' : '') + '>' + twTag(p) + '</div>' +
+    '<h3>' + esc(p.title.nl) + '</h3><p class="meta">' + p.size + ' · ' + TWX[L].from + ' ' + eur(min) + '</p></a>';
+}
+function twBookBlock(b, h1) {
+  var X = TWX[L], n = stock(b.slug), out = n <= 0;
+  return '<section class="split tw-book" id="boek"><div class="boek-cover"><img src="/img/tw/boek.webp" alt="" width="1181" height="1181" loading="lazy"></div><div>' +
+    '<p class="kicker">' + X.book + '</p>' + (h1 ? '<h1 class="display">' : '<h2 class="h2">') + X.bookTitle + (h1 ? '</h1>' : '</h2>') +
+    '<div class="prose">' + X.bookText.map(function (t) { return '<p>' + t + '</p>'; }).join('') + '</div>' +
+    (!out && n <= 10 ? '<p class="scarcity">' + X.left(n) + '</p>' : '') +
+    '<p class="price">' + eur(b.variants[0].price) + '</p>' +
+    '<div class="buttons"><button class="btn wide" data-buytw="boek" data-slug="boek"' + (out ? ' disabled' : '') + '>' + (out ? X.soldOut : T.addCart) + '</button></div>' +
+    '<p class="note">' + X.bookSpecs + '</p></div></section>' +
+    '<div class="inkijk" aria-label="' + X.browse + '">' + (b.inkijk || []).map(function (s) {
+      return '<div class="spread">' + s.map(function (pg) { return '<img src="/img/tw/inkijk/' + pg + '.webp" alt="" loading="lazy">'; }).join('') + '</div>';
+    }).join('') + '</div>';
+}
+R.tw = function () {
+  var X = TWX[L], all = twPrints();
+  var f = new URLSearchParams(location.search).get('formaat') || 'alle';
+  var list = all.filter(function (p) { return f === 'alle' || twSize(p) === f; });
+  var hero = all.filter(function (p) { return p.slug === 'de-oude-wester'; })[0] || all[0];
+  var xl = all.filter(function (p) { return p.xl; })[0];
+  var base = url('tw');
+  return '<section class="hero"><div><p class="kicker">' + X.kick + '</p><h1 class="display">' + X.title + '</h1><p class="lede">' + X.lede + '</p>' +
+      '<div class="links"><a class="textlink" href="#prints">' + X.seePrints(all.length) + '</a><a class="textlink" href="#boek">' + X.book + '</a><a class="textlink" href="#krant">' + X.paper + '</a></div></div>' +
+      '<figure class="hero-art"><a href="' + url('twprint', hero.slug) + '">' + twArt(hero, '', true) + '</a>' +
+      '<figcaption>' + (xl ? X.alsoXL(esc(hero.title.nl), url('twprint', xl.slug), xl.edition) : esc(hero.title.nl)) + '</figcaption></figure></section>' +
+    '<div class="section-head" id="prints"><div class="row"><h2 class="h2">' + X.prints + '</h2><span class="count">' + list.length + '</span></div>' +
+      '<div class="filterbar"><div class="filters" role="group">' + [['alle', X.all], ['klein', '23 × 23 cm'], ['groot', '32 × 32 cm'], ['xl', 'XL']].map(function (x) {
+        return '<a href="' + base + (x[0] === 'alle' ? '' : '?formaat=' + x[0]) + '#prints"' + (f === x[0] ? ' class="on" aria-current="true"' : '') + '>' + x[1] + '</a>';
+      }).join('') + '</div></div></div>' +
+    '<div class="grid">' + list.map(twCard).join('') + '</div>' +
+    twBookBlock(twBook(), false) +
+    '<section id="krant" class="tw-krant"><div class="section-head"><div class="row"><h2 class="h2">' + X.paper + '</h2><span class="count">' + DATA.twdzz.krant.length + '</span></div></div><p class="series-intro">' + X.paperText + '</p>' +
+      '<div class="krant-grid">' + DATA.twdzz.krant.map(function (k) {
+        return '<a href="/pdf/krant/' + k.slug + '.pdf" target="_blank" rel="noopener"><img src="/img/tw/krant/' + k.slug + '-440.webp" alt="" loading="lazy" width="1059" height="1359"><span>' + esc(k.title) + '</span><em>' + twDate(k.date) + ' · pdf</em></a>';
+      }).join('') + '</div></section>' +
+    '<section class="split tw-makers"><div><p class="kicker">' + X.makers + '</p><h2 class="h2">Staaf &amp; Rogier</h2><div class="prose">' + X.makersText.map(function (t) { return '<p>' + t + '</p>'; }).join('') + '</div></div>' +
+      '<img src="/img/tw/david-rogier.webp" alt="David de Winter en Rogier Cornelisse lezen Het Parool op een stoep" width="1600" height="1078" loading="lazy"></section>' +
+    '<section class="tw-videos">' + DATA.twdzz.videos.map(function (v) {
+      return '<div><p class="label">' + esc(v.title) + '</p><div class="video">' + (v.src
+        ? '<video controls preload="none" playsinline poster="' + v.poster + '" src="' + v.src + '"></video>'
+        : '<iframe src="https://player.vimeo.com/video/' + v.vimeo + '&amp;dnt=1" title="' + esc(v.title) + '" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>') + '</div></div>';
+    }).join('') + '</section>';
+};
+var TWSEL = {};
+function twBuy(p) {
+  var X = TWX[L], n = stock(p.slug), out = n <= 0, sel = TWSEL[p.slug] || 'pp';
+  var z = DATA.shipping.tw[0];
+  return '<fieldset class="opts"><legend class="label">' + X.finish + '</legend><div class="optrow two">' + p.variants.map(function (v) {
+      return '<label class="opt"><input type="radio" name="twv" value="' + v.id + '"' + (v.id === sel ? ' checked' : '') + (out ? ' disabled' : '') + '><span>' + (v.framed ? X.framed : X.mount) + '<small>' + (v.framed ? X.framedSub : X.mountSub) + ' · ' + eur(v.price) + '</small></span></label>';
+    }).join('') + '</div></fieldset>' +
+    '<p class="price">' + eur(p.variants.filter(function (v) { return v.id === sel; })[0].price) + '</p>' +
+    (out ? '<p class="state sold">' + X.soldOut + '</p>' : n <= 10 ? '<p class="scarcity">' + X.leftOf(n, p.edition) + '</p>' : '') +
+    '<div class="buttons"><button class="btn wide" data-buytw="' + sel + '" data-slug="' + esc(p.slug) + '"' + (out ? ' disabled' : '') + '>' + (out ? X.soldOut : T.addCart) + '</button></div>' +
+    '<p class="note">' + (p.xl ? X.shipXL : X.ship(eur(z.pp), eur(z.lijst))) + '</p>';
+}
+R.twprint = function (r) {
+  var p = printBy(r.slug);
+  if (!p || !p.tw) return null;
+  var X = TWX[L];
+  if (p.book) return '<a class="crumb" href="' + url('tw') + '">← ' + X.title + '</a>' + twBookBlock(p, true);
+  var k = twKrant(p);
+  var others = twPrints().filter(function (x) { return x.slug !== p.slug && twSize(x) === twSize(p) && stock(x.slug) > 0; }).slice(0, 4);
+  return '<a class="crumb" href="' + url('tw') + '#prints">← ' + X.allPrints + '</a>' +
+    '<div class="product"><figure class="stage"><div class="wall tw-wall">' + twArt(p, 'main', true) + '</div>' +
+      '<div class="tw-views"><a href="/img/tw/art/' + p.slug + '.webp" target="_blank" rel="noopener"><img src="/img/tw/thumb/' + p.slug + '-420.webp" alt=""><span>' + X.drawing + '</span></a>' +
+      '<a href="/img/tw/frame/' + p.slug + '.webp" target="_blank" rel="noopener"><img src="/img/tw/frame/' + p.slug + '.webp" alt="" loading="lazy"><span>' + X.framed + '</span></a>' +
+      (k ? '<a href="/pdf/krant/' + k.slug + '.pdf" target="_blank" rel="noopener"><img src="/img/tw/krant/' + k.slug + '-440.webp" alt="" loading="lazy" style="object-position:top"><span>' + X.inPaper + '</span></a>' : '') + '</div></figure>' +
+    '<div class="info"><p class="kicker">' + X.title + (p.xl ? ' · ' + X.xlEd : '') + '</p><h1 class="display">' + esc(p.title.nl) + '</h1><p class="sub">' + X.signed(p.edition) + '</p>' +
+      '<dl class="specs"><div><dt>' + X.size + '</dt><dd>' + p.size + ', ' + X.image + ' ' + p.imageSize + '</dd></div><div><dt>' + X.paperL + '</dt><dd>' + X.paperV + '</dd></div><div><dt>' + X.printL + '</dt><dd>' + X.printV + '</dd></div></dl>' +
+      '<div id="buy" data-tw="' + esc(p.slug) + '">' + twBuy(p) + '</div></div></div>' +
+    (k ? '<section class="split tw-paper"><a href="/pdf/krant/' + k.slug + '.pdf" target="_blank" rel="noopener"><img src="/img/tw/krant/' + k.slug + '.webp" alt="" loading="lazy" width="1059" height="1359"></a>' +
+      '<div><p class="kicker">' + X.paperKick + ' · ' + twDate(k.date) + '</p><p class="lede">' + X.paperQuote(esc(k.title)) + '</p><a class="btn outline" href="/pdf/krant/' + k.slug + '.pdf" target="_blank" rel="noopener">' + X.readPdf + '</a></div></section>' : '') +
+    (others.length ? '<section class="tw-more"><div class="section-head"><div class="row"><h2 class="h2">' + X.sameSize + '</h2></div></div><div class="grid">' + others.map(twCard).join('') + '</div></section>' : '');
 };
 
 var COM = {
@@ -548,7 +689,8 @@ function cartLines() {
     }
     var p = printBy(l.slug), v = p && p.variants.filter(function (x) { return x.id === l.variant; })[0];
     if (!v) return null;
-    return { i: i, l: l, item: p, print: true, title: tl(p.title), sub: T.print + ' ' + v.format + ' · ' + (v.framed ? T.framed : T.loose), price: v.price, ok: stock(p.slug) >= inCartPrints(p.slug), href: url('print', p.slug), kind: 'print', framed: v.framed };
+    var X = TWX[L], sub = p.book ? X.bookLine + ' · ' + v.dims : p.tw ? 'Toen we daar zo zaten · ' + p.size + ' · ' + (v.framed ? X.framedShort : X.mountShort) : T.print + ' ' + v.format + ' · ' + (v.framed ? T.framed : T.loose);
+    return { i: i, l: l, item: p, print: true, title: p.book ? 'Toen we daar zo zaten' : tl(p.title), sub: sub, price: v.price, ok: stock(p.slug) >= inCartPrints(p.slug), href: p.tw ? url('twprint', p.slug) : url('print', p.slug), kind: 'print', framed: v.framed, tw: !!p.tw, xl: !!p.xl, book: !!p.book };
   }).filter(Boolean);
 }
 var SHIP = null;
@@ -561,13 +703,14 @@ function drawCart() {
       (x.kind === 'print' ? '<span class="qty"><button type="button" data-q="-1" data-i="' + x.i + '" aria-label="-">−</button><span>' + x.l.qty + '</span><button type="button" data-q="1" data-i="' + x.i + '" aria-label="+">+</button></span> ' : '') +
       '<br><button class="rm" type="button" data-rm="' + x.i + '">' + T.remove + '</button></div><div class="amt">' + (x.price ? eur(x.price * x.l.qty) : '') + '</div></div>';
   }).join('');
-  var items = lines.map(function (x) { return { kind: x.kind, framed: x.framed }; });
+  var items = lines.map(function (x) { return { kind: x.kind, framed: x.framed, tw: x.tw, xl: x.xl, book: x.book, qty: x.l.qty }; });
   var opts = window.StaafShipping.options(DATA.shipping, items);
   if (!SHIP || !opts.some(function (o) { return o.id === SHIP; })) SHIP = opts[0].id;
   var sub = lines.reduce(function (a, x) { return a + (x.price || 0) * x.l.qty; }, 0);
   var sh = opts.filter(function (o) { return o.id === SHIP; })[0];
   var allOk = lines.every(function (x) { return x.ok; });
-  var zoneName = function (z) { var o = DATA.shipping.zones.filter(function (q) { return q.id === z; })[0]; return o ? tl(o) : z; };
+  var zt = lines.some(function (x) { return x.tw; }) ? (DATA.shipping.tw || []).concat(DATA.shipping.zones) : DATA.shipping.zones;
+  var zoneName = function (z) { var o = zt.filter(function (q) { return q.id === z; })[0]; return o ? tl(o) : z; };
   var sum = $('#sum');
   var keep = {}; $$('input', sum).forEach(function (i) { keep[i.name] = i.value; });
   sum.innerHTML = '<p class="label">' + T.howGet + '</p><div class="ship">' + opts.map(function (o) {
@@ -647,7 +790,8 @@ function titleFor(r) {
   var base = 'Staaf';
   if (r.name === 'work') { var w = work(r.slug); if (w) return tl(w.title) + ' · ' + base; }
   if (r.name === 'print') { var p = printBy(r.slug); if (p) return 'Print ' + tl(p.title) + ' · ' + base; }
-  var names = { home: L === 'en' ? 'Paintings from Amsterdam' : 'Schilderijen uit Amsterdam', prints: T.printsTitle, commissions: COM[L].kick, about: T.aboutTitle, cart: T.cartTitle, thanks: T.thanksTitle, terms: T.legal.terms, privacy: T.legal.privacy, withdraw: T.legal.withdraw };
+  if (r.name === 'twprint') { var q = printBy(r.slug); if (q) return (q.book ? 'Toen we daar zo zaten' : tl(q.title) + ' · Toen we daar zo zaten') + ' · ' + base; }
+  var names = { home: L === 'en' ? 'Paintings from Amsterdam' : 'Schilderijen uit Amsterdam', prints: T.printsTitle, commissions: COM[L].kick, about: T.aboutTitle, cart: T.cartTitle, thanks: T.thanksTitle, terms: T.legal.terms, privacy: T.legal.privacy, withdraw: T.legal.withdraw, tw: 'Toen we daar zo zaten' };
   return r.name === 'home' ? base + ' · ' + names.home : names[r.name] + ' · ' + base;
 }
 
@@ -669,6 +813,15 @@ function refreshLive() {
   } else if (r.name === 'print') {
     var p = printBy(r.slug), b2 = $('#buy');
     if (p && b2) b2.innerHTML = printBuy(p);
+  } else if (r.name === 'twprint') {
+    var tp = printBy(r.slug), b3 = $('#buy');
+    if (tp && !tp.book && b3) b3.innerHTML = twBuy(tp);
+  } else if (r.name === 'tw') {
+    var tmp2 = document.createElement('div'); tmp2.innerHTML = R.tw(r);
+    var g1 = $('#prints + .grid', $('#view')), g2 = $('#prints + .grid', tmp2);
+    if (g1 && g2 && g1.innerHTML !== g2.innerHTML) g1.innerHTML = g2.innerHTML;
+    var k1 = $('#boek', $('#view')), k2 = $('#boek', tmp2);
+    if (k1 && k2 && k1.innerHTML !== k2.innerHTML) k1.innerHTML = k2.innerHTML;
   } else if (r.name === 'cart') drawCart();
 }
 
@@ -691,6 +844,11 @@ document.addEventListener('click', function (e) {
   if (!b) return;
   if (b.dataset.buy) { addToCart({ kind: 'work', slug: b.dataset.buy, qty: 1 }); refreshLive(); }
   else if (b.dataset.buyprint) { addToCart({ kind: 'print', slug: ROUTE.slug, variant: b.dataset.buyprint, qty: 1 }); }
+  else if (b.dataset.buytw) {
+    var tp = printBy(b.dataset.slug);
+    if (tp && inCartPrints(tp.slug) >= stock(tp.slug)) toast(stock(tp.slug) <= 0 ? TWX[L].soldOut : TWX[L].left(stock(tp.slug)));
+    else addToCart({ kind: 'print', slug: b.dataset.slug, variant: b.dataset.buytw, qty: 1 });
+  }
   else if (b.dataset.ask) {
     var w = work(ROUTE.slug), box = $('#ask');
     box.innerHTML = askForm(b.dataset.ask, w);
@@ -716,6 +874,7 @@ document.addEventListener('click', function (e) {
 document.addEventListener('change', function (e) {
   var t = e.target;
   if (t.name === 'ship') { SHIP = t.value; drawCart(); }
+  if (t.name === 'twv' && ROUTE.name === 'twprint') { TWSEL[ROUTE.slug] = t.value; $('#buy').innerHTML = twBuy(printBy(ROUTE.slug)); var el2 = $('input[name=twv]:checked'); if (el2) el2.focus(); }
   if ((t.name === 'fmt' || t.name === 'fin') && ROUTE.name === 'print') {
     var s = PSEL[ROUTE.slug]; if (t.name === 'fmt') s.format = t.value; else s.framed = t.value === '1';
     $('#buy').innerHTML = printBuy(printBy(ROUTE.slug));
@@ -777,9 +936,13 @@ function loadLive() {
 }
 fetch('/data.json').then(function (r) { return r.json(); }).then(function (d) {
   DATA = d; mergeLive(); chrome();
+  // Oude adressen van toenwedaarzozaten.netlify.app (#print-…, #boek) naar de nieuwe pagina's.
+  if (parse(location.pathname).name === 'tw' && /^#(print-|boek$)/.test(location.hash)) history.replaceState(null, '', url('twprint', location.hash === '#boek' ? 'boek' : location.hash.slice(7)));
   var r = parse(location.pathname), main = $('#view');
   var pre = main.dataset.route === r.name + (r.slug ? ':' + r.slug : '');
   var isNew = r.name === 'work' && !work(r.slug); // misschien een werk dat net in /beheer is toegevoegd
+  if (r.name === 'cart' && CART.length) pre = false; // de vooraf opgebouwde winkelwagen is altijd leeg
+  if (r.name === 'twprint' && !printBy(r.slug)) { history.replaceState(null, '', url('tw')); r = parse(location.pathname); pre = false; }
   if (pre && !location.search) { ROUTE = r; setNav(r.name); langLink(r); updateCount(); if (r.name === 'cart') drawCart(); if (r.name === 'thanks') { CART = []; saveCart(); } }
   else if (!isNew) render({ keepScroll: true });
   loadLive().then(function () { if (isNew || (ROUTE && ROUTE.notfound)) render(); });

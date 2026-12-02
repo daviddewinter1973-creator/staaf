@@ -34,8 +34,8 @@ def serve():
 
 data = json.load(open(os.path.join(ROOT, 'data.json')))
 P = {
-    'nl': {'home': '/', 'work': '/werk/', 'prints': '/prints', 'print': '/prints/', 'commissions': '/opdrachten', 'about': '/over', 'cart': '/winkelwagen', 'thanks': '/bedankt', 'terms': '/voorwaarden', 'privacy': '/privacy', 'withdraw': '/annuleren'},
-    'en': {'home': '/en/', 'work': '/en/work/', 'prints': '/en/prints', 'print': '/en/prints/', 'commissions': '/en/commissions', 'about': '/en/about', 'cart': '/en/cart', 'thanks': '/en/thanks', 'terms': '/en/terms', 'privacy': '/en/privacy', 'withdraw': '/en/cancel'},
+    'nl': {'home': '/', 'work': '/werk/', 'prints': '/prints', 'print': '/prints/', 'commissions': '/opdrachten', 'about': '/over', 'cart': '/winkelwagen', 'thanks': '/bedankt', 'terms': '/voorwaarden', 'privacy': '/privacy', 'withdraw': '/annuleren', 'tw': '/toen-we-daar-zo-zaten', 'twprint': '/toen-we-daar-zo-zaten/'},
+    'en': {'home': '/en/', 'work': '/en/work/', 'prints': '/en/prints', 'print': '/en/prints/', 'commissions': '/en/commissions', 'about': '/en/about', 'cart': '/en/cart', 'thanks': '/en/thanks', 'terms': '/en/terms', 'privacy': '/en/privacy', 'withdraw': '/en/cancel', 'tw': '/en/toen-we-daar-zo-zaten', 'twprint': '/en/toen-we-daar-zo-zaten/'},
 }
 DESC = {
     'nl': {'home': 'Schilderijen van Staaf (David de Winter): Mokum in olie, Amsterdam in olieverf, en ouder werk. Originelen, gesigneerde prints en schilderijen in opdracht. Galerie Staaf, Bloemgracht 158, Amsterdam.',
@@ -57,12 +57,12 @@ DESC = {
 
 def routes():
     for lang in ('nl', 'en'):
-        for name in ('home', 'prints', 'commissions', 'about', 'cart', 'thanks', 'terms', 'privacy', 'withdraw'):
+        for name in ('home', 'prints', 'commissions', 'about', 'cart', 'thanks', 'terms', 'privacy', 'withdraw', 'tw'):
             yield lang, name, None
         for w in data['works']:
             yield lang, 'work', w['slug']
         for p in data['prints']:
-            yield lang, 'print', p['slug']
+            yield lang, 'twprint' if p.get('tw') else 'print', p['slug']
 
 
 def path_of(lang, name, slug):
@@ -92,6 +92,19 @@ def meta(lang, name, slug):
         d = (f"Gesigneerde print van {t(p['title'])}, Baryta fine art, oplage 50 per formaat." if lang == 'nl'
              else f"Signed print of {t(p['title'])}, Baryta fine art, edition of 50 per size.")
         return d, f"{SITE}/img/w/print-{slug}-0-1200.webp"
+    if name == 'twprint':
+        p = next(x for x in data['prints'] if x['slug'] == slug)
+        if p.get('book'):
+            d = ('Toen we daar zo zaten, het boek: alle 52 terrasverhalen en tekeningen van Staaf en Rogier Cornelisse uit Het Parool.' if lang == 'nl'
+                 else 'Toen we daar zo zaten, the book: all 52 terrace stories and drawings by Staaf and Rogier Cornelisse from Het Parool.')
+            return d, f"{SITE}/img/tw/boek.webp"
+        d = (f"{p['title']['nl']}: gesigneerde print uit Toen we daar zo zaten, de terrastekeningen van Staaf in Het Parool. Oplage {p['edition']}." if lang == 'nl'
+             else f"{p['title']['nl']}: signed print from Toen we daar zo zaten, Staaf's terrace drawings for Het Parool. Edition of {p['edition']}.")
+        return d, f"{SITE}/img/tw/art/{slug}-1000.webp"
+    if name == 'tw':
+        d = ('Toen we daar zo zaten: een jaar lang Amsterdamse terrassen, getekend door Staaf en beschreven door Rogier Cornelisse in Het Parool. Gesigneerde prints en het boek.' if lang == 'nl'
+             else 'Toen we daar zo zaten: a year of Amsterdam terraces, drawn by Staaf and written by Rogier Cornelisse for Het Parool. Signed prints and the book.')
+        return d, f"{SITE}/img/tw/art/de-oude-wester-1000.webp"
     return DESC[lang].get(name, DESC[lang]['home']), img
 
 

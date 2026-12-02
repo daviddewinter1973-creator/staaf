@@ -37,7 +37,6 @@ data = {
         'whatsapp': 'https://wa.me/31655790246',
         'instagram': 'https://www.instagram.com/staaf.nl/',
         'instagramCommissions': 'https://www.instagram.com/commissions_by_staaf/',
-        'twdzz': 'https://toenwedaarzozaten.netlify.app',
         'kvk': '34248999', 'btw': 'NL001919872B29',
     },
     # Verzendkosten in centen. Originelen en ingelijste prints: ophalen of bezorgen in overleg.
@@ -50,5 +49,10 @@ data = {
     },
 }
 data['texts'] = json.load(open('data/texts.json'))
+# Toen we daar zo zaten: terrasprints en het boek, met eigen verzendtabel (PostNL, per doos).
+tw = json.load(open('data/twdzz.json'))
+data['prints'] = data['prints'] + tw['prints']
+data['shipping']['tw'] = tw['zones']
+data['twdzz'] = {'krant': tw['krant'], 'videos': tw['videos']}
 json.dump(data, open('data.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('data.json', len(json.dumps(data)) // 1024, 'KB')
