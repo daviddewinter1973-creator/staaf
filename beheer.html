@@ -186,7 +186,7 @@ function draw() {
         '<label class="field" style="grid-column:span 2"><span>Toelichting NL</span><textarea data-f="note.nl">' + esc(c.note ? c.note.nl : '') + '</textarea></label>' +
         '<label class="field" style="grid-column:span 2"><span>Toelichting EN</span><textarea data-f="note.en">' + esc(c.note ? c.note.en : '') + '</textarea></label>' +
         '<label class="field" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-f="hidden" style="width:auto"' + (c.hidden ? ' checked' : '') + '> Verberg op de site</label>' +
-        '<div class="field" style="grid-column:1 / -1;align-self:center"><button class="btn" data-save style="margin-right:14px">Opslaan</button><a class="mini" href="/werk/' + esc(w.slug) + '" target="_blank">Bekijk op de site ↗</a>' + (w.extra ? ' &nbsp; <button class="mini" data-remove style="color:#b00020">Verwijder dit werk</button>' : '') + '</div>' +
+        '<div class="field" style="grid-column:1 / -1;align-self:center"><button class="btn" data-save style="margin-right:14px">Opslaan</button><button class="btn outline" data-cancel style="margin-right:14px">Annuleren</button><a class="mini" href="/werk/' + esc(w.slug) + '" target="_blank">Bekijk op de site ↗</a>' + (w.extra ? ' &nbsp; <button class="mini" data-remove style="color:#b00020">Verwijder dit werk</button>' : '') + '</div>' +
         '</div></td></tr>';
     }
     return row;
@@ -227,6 +227,7 @@ document.addEventListener('click', function (e) {
     document.querySelectorAll('.tabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
     document.querySelectorAll('[data-pane]').forEach(function (p) { p.hidden = p.dataset.pane !== b.dataset.tab; });
   }
+  if (b.hasAttribute('data-cancel')) { delete CH[b.closest('tr').dataset.slug]; OPEN = null; draw(); bar(); return; }
   if (b.hasAttribute('data-save')) { if (Object.keys(CH).length + Object.keys(PCH).length) $('#save').click(); else { OPEN = null; draw(); } return; }
   if (b.hasAttribute('data-edit')) { var s = b.closest('tr').dataset.slug; OPEN = OPEN === s ? null : s; draw(); }
   if (b.hasAttribute('data-remove')) {
