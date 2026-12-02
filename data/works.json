@@ -642,7 +642,7 @@
     "en": "Regret"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 137500,
@@ -699,7 +699,7 @@
     "en": "High"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 137500,
@@ -1122,7 +1122,7 @@
     "en": "Hallucination"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 137500,
@@ -1179,7 +1179,7 @@
     "en": "Golden age of ballooning"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "verkocht",
    "price": null,
@@ -1232,7 +1232,7 @@
     "en": "Avalanche"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 125000,
@@ -1289,7 +1289,7 @@
     "en": "I can't complain"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 137500,
@@ -1342,7 +1342,7 @@
     "en": "Caught in the act"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 137500,
@@ -2204,7 +2204,7 @@
     "en": "Quiet"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 237500,
@@ -2261,7 +2261,7 @@
     "en": "Hand"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 237500,
@@ -2326,7 +2326,7 @@
     "en": "Morphy"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 125000,
@@ -2436,7 +2436,7 @@
     "en": "Hehehe"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 137500,
@@ -2497,7 +2497,7 @@
     "en": "Is this the one?"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 125000,
@@ -2696,7 +2696,7 @@
     "en": "Until here"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 237500,
@@ -3531,7 +3531,7 @@
     "en": "Show 12"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "beschikbaar",
    "price": 165000,
@@ -3588,7 +3588,7 @@
     "en": "Show 22 AI"
    },
    "series": [
-    "laag"
+    "ouder"
    ],
    "status": "verkocht",
    "price": 165000,

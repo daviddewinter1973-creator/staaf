@@ -44,7 +44,7 @@ var STR = {
     aboutTitle: 'Over Staaf',
     seenTitle: 'Gezien bij',
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Overzichtstentoonstelling 50 jaar Staaf, Vrij Paleis'], ['2021', 'Boek Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Wekelijkse rubriek Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['sinds 2008', 'Open Ateliers Jordaan']],
-    olderWork: 'Ouder werk',
+    olderWork: 'Oudere reeksen',
     terms3: 'Liever in termijnen? Je kunt renteloos in termijnen betalen. Stel een vraag, dan regelen we het.',
     visit: 'Langskomen', whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
     soldHead: 'Al verkocht', soldIntro: 'Deze werken hebben een thuis gevonden. Iets in deze geest, maar dan van jou? Dat kan in opdracht.',
@@ -91,7 +91,7 @@ var STR = {
     aboutTitle: 'About Staaf',
     seenTitle: 'Shown at',
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Retrospective 50 years of Staaf, Vrij Paleis'], ['2021', 'Book Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Weekly column Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['since 2008', 'Open Ateliers Jordaan']],
-    olderWork: 'Earlier work',
+    olderWork: 'Earlier series',
     terms3: 'Prefer to pay in instalments? You can pay interest-free in instalments. Ask us and we will arrange it.',
     visit: 'Visit', whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
     soldHead: 'Already sold', soldIntro: 'These works have found a home. Want something in this spirit, made for you? That is what commissions are for.',
@@ -160,6 +160,9 @@ function mergeLive() {
     if (!o) return w;
     var m = {}; for (var k in w) m[k] = w[k]; for (var j in o) m[j] = o[j];
     return m;
+  }).map(function (w) { // de reeks 'laag' is opgegaan in 'ouder' (eerder werk)
+    if (w.series && w.series.indexOf('laag') >= 0) { var c = {}; for (var k in w) c[k] = w[k]; c.series = w.series.map(function (s) { return s === 'laag' ? 'ouder' : s; }).filter(function (s, i, a) { return a.indexOf(s) === i; }); return c; }
+    return w;
   }).filter(function (w) { return !w.hidden; });
 }
 function work(slug) { return WORKS.filter(function (w) { return w.slug === slug; })[0]; }
@@ -265,7 +268,7 @@ R.home = function () {
   if (!f.status) list.sort(function (a, b) { return (forSale(b) ? 1 : 0) - (forSale(a) ? 1 : 0); });
   var ser = DATA.series.filter(function (s) { return s.id === f.reeks; })[0];
   var sl = '<div class="filters" role="group" aria-label="' + T.series + '">' +
-    DATA.series.map(function (s, i) { return (i === 1 ? '<span class="flabel">' + T.olderWork + ':</span>' : '') + '<a href="' + filterHref(s.id, f.status) + '"' + (f.reeks === s.id ? ' class="on" aria-current="true"' : '') + '>' + esc(tl(s)) + '</a>'; }).join('') +
+    DATA.series.map(function (s, i) { return (i === 2 ? '<span class="flabel">' + T.olderWork + ':</span>' : '') + '<a href="' + filterHref(s.id, f.status) + '"' + (f.reeks === s.id ? ' class="on" aria-current="true"' : '') + '>' + esc(tl(s)) + '</a>'; }).join('') +
     '<a href="' + filterHref('', f.status) + '"' + (!f.reeks ? ' class="on" aria-current="true"' : '') + '>' + T.allSeries + '</a></div>';
   var st = '<div class="filters" role="group" aria-label="Status">' +
     [['', T.all], ['te-koop', T.forSale], ['verkocht', T.sold]].map(function (x) {
