@@ -780,6 +780,7 @@ fetch('/data.json').then(function (r) { return r.json(); }).then(function (d) {
   var r = parse(location.pathname), main = $('#view');
   var pre = main.dataset.route === r.name + (r.slug ? ':' + r.slug : '');
   var isNew = r.name === 'work' && !work(r.slug); // misschien een werk dat net in /beheer is toegevoegd
+  if (r.name === 'cart' && CART.length) pre = false; // de vooraf opgebouwde winkelwagen is altijd leeg
   if (pre && !location.search) { ROUTE = r; setNav(r.name); langLink(r); updateCount(); if (r.name === 'cart') drawCart(); if (r.name === 'thanks') { CART = []; saveCart(); } }
   else if (!isNew) render({ keepScroll: true });
   loadLive().then(function () { if (isNew || (ROUTE && ROUTE.notfound)) render(); });
