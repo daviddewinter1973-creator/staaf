@@ -5,7 +5,7 @@ Statische site met een paar Netlify Functions. Geen Squarespace meer.
 ## Dagelijks gebruik (geen code nodig)
 Ga naar **/beheer** en log in met het beheerwachtwoord.
 - **Werken**: status (beschikbaar, gereserveerd, verkocht, niet te koop), prijs, titels, techniek, formaat, reeks, toelichting, verbergen.
-- **Prints**: voorraad per formaat en uitvoering. Zichtbaar op de site vanaf 10 of minder.
+- **Prints**: voorraad per print (Mokum-prints, de terrasprints van Toen we daar zo zaten en het boek). Zichtbaar op de site vanaf 10 of minder.
 - **Nieuw werk**: titel, gegevens en foto's. Staat direct online.
 - **Teksten**: de vaste teksten (homepage, Over Staaf, langskomen, uitleg per reeks). Leeg = standaardtekst uit `data/texts.json`.
 - **Verkopen**: betaalde bestellingen. Reserveringen en vragen staan in Netlify onder *Forms*.
@@ -24,3 +24,8 @@ zodat niemand anders het tegelijk kan kopen.
 - `netlify/functions/`: `state` (live status), `checkout` (Mollie), `mollie-webhook`, `beheer`, `beeld` (foto's van zelf toegevoegde werken).
 
 Na een wijziging in app.js, style.css of data: `python3 tools/build_data.py && python3 tools/prerender.py`.
+
+## Toen we daar zo zaten
+Sinds december 2026 onderdeel van deze site: /toen-we-daar-zo-zaten. Terrasprints en boek staan in `data/twdzz.json`
+(gemaakt uit de oude site), beelden in `img/tw/`, krantenpagina's in `pdf/krant/`. Verzending per PostNL-doos volgens `shipping.tw`.
+De oude site toenwedaarzozaten.netlify.app kan met één doorverwijzing naar /toen-we-daar-zo-zaten; links als #print-hoppe komen dan op de juiste print uit.

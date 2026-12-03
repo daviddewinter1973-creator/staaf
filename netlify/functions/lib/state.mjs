@@ -54,7 +54,7 @@ export async function currentState(origin, data) {
   for (const sale of sales) {
     for (const [kind, slug, variant, qty] of sale.items) {
       if (kind === 'work') { if (!lastSale[slug] || sale.at > lastSale[slug]) lastSale[slug] = sale.at; }
-      else if (sale.at > basis.printsAt) {
+      else if (kind === 'print' && sale.at > basis.printsAt) {
         soldPrints[slug] = (soldPrints[slug] || 0) + qty;
       }
     }
