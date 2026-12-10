@@ -48,9 +48,12 @@ export default async (req) => {
       wanted[p.slug] = (wanted[p.slug] || 0) + qty;
       const left = state.prints[p.slug] ?? 0;
       if (left < wanted[p.slug]) return json(409, { error: left === 0
-        ? T(`De print ${p.title.nl} is uitverkocht.`, `The print ${p.title.en} is sold out.`)
-        : T(`Van de print ${p.title.nl} zijn er nog ${left}.`, `Only ${left} left of the print ${p.title.en}.`) });
-      lines.push({ kind: 'print', framed: v.framed, name: `Print ${p.title.nl}, ${v.format}${v.framed ? ' ingelijst' : ''}`, qty, price: v.price });
+        ? T(`${p.title.nl} is uitverkocht.`, `${p.title.en} is sold out.`)
+        : T(`Van ${p.title.nl} zijn er nog ${left}.`, `Only ${left} left of ${p.title.en}.`) });
+      const name = p.book ? 'Boek Toen we daar zo zaten'
+        : p.tw ? `Terrasprint ${p.title.nl}, ${p.size}${v.framed ? ' ingelijst' : ' met passe-partout'}`
+        : `Print ${p.title.nl}, ${v.format}${v.framed ? ' ingelijst' : ''}`;
+      lines.push({ kind: 'print', framed: v.framed, tw: !!p.tw, xl: !!p.xl, book: !!p.book, name, qty, price: v.price });
       meta.push(['print', p.slug, v.id, qty]);
       total += v.price * qty;
     }

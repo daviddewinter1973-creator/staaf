@@ -46,6 +46,9 @@ async function mails(site, p, items) {
     const pr = data.prints.find(x => x.slug === slug);
     const v = pr?.variants.find(x => x.id === variant);
     const t = pr ? pr.title[en ? 'en' : 'nl'] : slug;
+    const tw = `${site}/${en ? 'en/' : ''}toen-we-daar-zo-zaten/${slug}`;
+    if (pr?.book) return { txt: T('Boek: Toen we daar zo zaten', 'Book: Toen we daar zo zaten'), qty, url: tw };
+    if (pr?.tw) return { txt: `${T('Terrasprint', 'Terrace print')}: ${t}, ${pr.size} ${v?.framed ? T('ingelijst', 'framed') : T('met passe-partout', 'with mount')}`, qty, url: tw };
     return { txt: `Print: ${t}, ${v ? v.format : variant} ${v?.framed ? T('ingelijst', 'framed') : T('los', 'unframed')}`, qty, url: `${site}/${en ? 'en/' : ''}prints/${slug}` };
   }); };
   const nlLines = makeLines(false), lines = makeLines(en);

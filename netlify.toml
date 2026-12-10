@@ -14,6 +14,84 @@
 
 # ---- Oude Squarespace-adressen naar de nieuwe site (301). Moet boven de vangregels hieronder staan. ----
 [[redirects]]
+  from = "/adam-terrace-views-2018/bar-americain"
+  to = "/toen-we-daar-zo-zaten/bar-americain"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/adam-terrace-views-2018/t-smalle"
+  to = "/toen-we-daar-zo-zaten/t-smalle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/broodje-bert"
+  to = "/toen-we-daar-zo-zaten/broodje-bert"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/de-balie"
+  to = "/toen-we-daar-zo-zaten/de-balie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/de-brabantse-aap"
+  to = "/toen-we-daar-zo-zaten/de-brabantse-aap"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/festina-lente"
+  to = "/toen-we-daar-zo-zaten/festina-lente"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/p-king"
+  to = "/toen-we-daar-zo-zaten/p-king"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/pacific-parc"
+  to = "/toen-we-daar-zo-zaten/pacific-parc"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/pllek"
+  to = "/toen-we-daar-zo-zaten/pllek"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2017/tabac"
+  to = "/toen-we-daar-zo-zaten/tabac"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2018/schiller"
+  to = "/toen-we-daar-zo-zaten/schiller"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2018/stadsschouwburg"
+  to = "/toen-we-daar-zo-zaten/stadsschouwburg"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terrace-view-2018/wildschut"
+  to = "/toen-we-daar-zo-zaten/wildschut"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/50-jaar-staaf-expo/20-cent"
   to = "/werk/20-cent"
   status = 301
@@ -783,49 +861,49 @@
 
 [[redirects]]
   from = "/terrace-view-2017/*"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
 [[redirects]]
   from = "/terrace-view-2017"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
 [[redirects]]
   from = "/terrace-view-2018/*"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
 [[redirects]]
   from = "/terrace-view-2018"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
 [[redirects]]
   from = "/adam-terrace-views-2018/*"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
 [[redirects]]
   from = "/adam-terrace-views-2018"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
 [[redirects]]
   from = "/terraces/*"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
 [[redirects]]
   from = "/terraces"
-  to = "https://toenwedaarzozaten.netlify.app/"
+  to = "/toen-we-daar-zo-zaten"
   status = 301
   force = true
 
