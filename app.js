@@ -46,7 +46,7 @@ var STR = {
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Overzichtstentoonstelling 50 jaar Staaf, Vrij Paleis'], ['2021', 'Boek Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Wekelijkse rubriek Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['sinds 2008', 'Open Ateliers Jordaan']],
     olderWork: 'Oudere reeksen',
     terms3: 'Liever in termijnen? Je kunt renteloos in termijnen betalen. Stel een vraag, dan regelen we het.',
-    visit: 'Langskomen', whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
+    visit: 'Langskomen', whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur ↗', commissionsLink: 'Schilderijen in opdracht',
     soldHead: 'Al verkocht', soldIntro: 'Deze werken hebben een thuis gevonden. Iets in deze geest, maar dan van jou? Dat kan in opdracht.',
     legal: { terms: 'Voorwaarden', privacy: 'Privacy', withdraw: 'Bestelling annuleren' },
     wdIntro: 'Je hebt 14 dagen bedenktijd vanaf de dag dat je je bestelling ontvangt. Wil je de koop annuleren? Vul dit formulier in. Je hoeft geen reden te geven. Je krijgt per mail een bevestiging.',
@@ -93,7 +93,7 @@ var STR = {
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Retrospective 50 years of Staaf, Vrij Paleis'], ['2021', 'Book Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Weekly column Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['since 2008', 'Open Ateliers Jordaan']],
     olderWork: 'Earlier series',
     terms3: 'Prefer to pay in instalments? You can pay interest-free in instalments. Ask us and we will arrange it.',
-    visit: 'Visit', whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
+    visit: 'Visit', whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director ↗', commissionsLink: 'Commissioned paintings',
     soldHead: 'Already sold', soldIntro: 'These works have found a home. Want something in this spirit, made for you? That is what commissions are for.',
     legal: { terms: 'Terms', privacy: 'Privacy', withdraw: 'Cancel an order' },
     wdIntro: 'You have 14 days to change your mind, counting from the day you receive your order. Want to cancel? Fill in this form. You do not need to give a reason. We will confirm by email.',
@@ -569,7 +569,7 @@ var COM = {
 R.commissions = function () {
   var C = COM[L], c = DATA.contact;
   var imgs = ['c00', 'c02', 'c03', 'c04', 'c05'];
-  return '<section class="hero"><div><img class="seal" src="/img/opdracht/zegel.webp" width="360" height="366" alt="Commissions by Staaf"><p class="kicker">' + C.kick + '</p><h1 class="display">' + C.title + '</h1><p class="lede">' + C.lede + '</p>' +
+  return '<section class="hero"><div><img class="seal" src="/img/opdracht/zegel-2.webp" width="360" height="366" alt="Commissions by Staaf"><p class="kicker">' + C.kick + '</p><h1 class="display">' + C.title + '</h1><p class="lede">' + C.lede + '</p>' +
       '<div class="links"><a class="btn" href="#begin">' + C.start + '</a></div></div>' +
       '<figure class="hero-art"><img src="/img/opdracht/c01.webp" width="1100" height="786" alt="" fetchpriority="high"></figure></section>' +
     '<div class="section-head"><div class="row"><h2 class="h2">' + C.how + '</h2></div></div>' +
@@ -593,8 +593,8 @@ R.about = function () {
   var c = DATA.contact;
   return '<div class="split over"><div><p class="kicker">Staaf · David de Winter</p><h1 class="display">' + T.aboutTitle + '</h1><div class="prose">' + tx('about').split(/\n\s*\n/).map(function (p) { return '<p>' + esc(p.trim()) + '</p>'; }).join('') + '</div>' +
       '<h2 class="h3" style="margin:34px 0 10px">' + T.seenTitle + '</h2><dl class="seen">' + T.seen.map(function (x) { return '<div><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>'; }).join('') + '</dl>' +
-      '<div class="links" style="margin-top:28px"><a class="textlink" href="' + url('commissions') + '">' + T.commissionsLink + '</a><a class="textlink" href="https://www.daviddewinter.nl">' + T.directorLink + ' ↗</a></div></div>' +
-      '<figure class="portrait"><img src="/img/david.webp" width="525" height="820" alt="' + (L === 'en' ? 'David de Winter, alias Staaf' : 'David de Winter, alias Staaf') + '" fetchpriority="high"></figure></div>' +
+      '<div class="links" style="margin-top:28px"><a class="textlink" href="' + url('commissions') + '">' + T.commissionsLink + '</a><a class="textlink" href="https://www.daviddewinter.nl" target="_blank" rel="noopener">' + T.directorLink + ' ↗</a></div></div>' +
+      '<figure class="portrait"><img src="/img/david-2.webp" width="525" height="730" alt="' + (L === 'en' ? 'David de Winter, alias Staaf' : 'David de Winter, alias Staaf') + '" fetchpriority="high"></figure></div>' +
     '<section class="split block mid"><div class="facts"><h2 class="h2">' + T.visit + '</h2><p class="lede">' + esc(tx('visitText')) + '</p>' +
       '<p><span class="label">Galerie Staaf</span><br>' + c.address.join('<br>') + '</p>' +
       '<p><span class="label">Contact</span><br><a href="mailto:' + c.email + '">' + c.email + '</a><br><a href="tel:' + c.tel + '">' + c.phone + '</a> · <a href="' + c.whatsapp + '">' + T.whatsapp + '</a></p>' +
