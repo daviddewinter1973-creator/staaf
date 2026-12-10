@@ -46,6 +46,7 @@ var STR = {
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Overzichtstentoonstelling 50 jaar Staaf, Vrij Paleis'], ['2021', 'Boek Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Wekelijkse rubriek Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['sinds 2008', 'Open Ateliers Jordaan']],
     olderWork: 'Oudere reeksen',
     terms3: 'Liever in termijnen? Je kunt renteloos in termijnen betalen. Stel een vraag, dan regelen we het.',
+    giftTitle: 'Cadeaubon', giftText: 'Liever de ander laten kiezen? Er is ook een cadeaubon van Galerie Staaf, voor een bedrag naar keuze. Te besteden aan een schilderij, een print of een schilderij in opdracht. Bestel hem via mail of WhatsApp.', giftMail: 'Cadeaubon Galerie Staaf',
     visit: 'Langskomen', whatsapp: 'WhatsApp', route: 'Route', directorLink: 'Werk als regisseur', commissionsLink: 'Schilderijen in opdracht',
     soldHead: 'Al verkocht', soldIntro: 'Deze werken hebben een thuis gevonden. Iets in deze geest, maar dan van jou? Dat kan in opdracht.',
     legal: { terms: 'Voorwaarden', privacy: 'Privacy', withdraw: 'Bestelling annuleren' },
@@ -93,6 +94,7 @@ var STR = {
     seen: [['2026', 'Hee Amsterdam, SBK Amsterdam'], ['2023', 'Retrospective 50 years of Staaf, Vrij Paleis'], ['2021', 'Book Toen we daar zo zaten · Design Market Museumplein'], ['2019', 'Affordable Art Fair · Hotel Mercier'], ['2018', 'Weekly column Toen we daar zo zaten in Het Parool · Museum Identities · Sille Galerie, Oudewater'], ['2014', 'KunstRai · Mythe &amp; Muse, Loods 6'], ['2009', 'Affordable Art Fair'], ['since 2008', 'Open Ateliers Jordaan']],
     olderWork: 'Earlier series',
     terms3: 'Prefer to pay in instalments? You can pay interest-free in instalments. Ask us and we will arrange it.',
+    giftTitle: 'Gift voucher', giftText: 'Rather let them choose? There is also a Galerie Staaf gift voucher, for any amount you like. It can be spent on a painting, a print or a commissioned painting. Order it by email or WhatsApp.', giftMail: 'Gift voucher Galerie Staaf',
     visit: 'Visit', whatsapp: 'WhatsApp', route: 'Directions', directorLink: 'Work as a director', commissionsLink: 'Commissioned paintings',
     soldHead: 'Already sold', soldIntro: 'These works have found a home. Want something in this spirit, made for you? That is what commissions are for.',
     legal: { terms: 'Terms', privacy: 'Privacy', withdraw: 'Cancel an order' },
@@ -256,6 +258,11 @@ function grids(list, f) {
     (gone.length ? '<div class="sold-head"><h3 class="h3">' + T.soldHead + '</h3><p>' + T.soldIntro + ' <a href="' + url('commissions') + '">' + T.commissionsLink + '</a></p></div><div class="grid sold">' + gone.map(card).join('') + '</div>' : '');
 }
 
+function giftNote() {
+  var c = DATA.contact;
+  return '<section class="gift"><h2 class="h3">' + T.giftTitle + '</h2><p>' + T.giftText + '</p><p class="links"><a class="textlink" href="mailto:' + c.email + '?subject=' + encodeURIComponent(T.giftMail) + '">' + c.email + '</a><a class="textlink" href="' + c.whatsapp + '">WhatsApp</a></p></section>';
+}
+
 R.home = function () {
   var f = filterState();
   var feat = work(DATA.featured) || WORKS.filter(forSale)[0] || WORKS[0];
@@ -291,7 +298,7 @@ R.home = function () {
     '<div id="werkgrid">' + grids(list, f) + '</div>' +
     '<section class="tiles">' + tiles.map(function (t, i) {
       return '<a class="tile" href="' + t[1] + '"><div class="ph"><img src="' + t[2] + '" alt="" loading="lazy" width="600" height="450"></div><h3 class="h3">' + T.tiles[i][0] + '</h3><p>' + T.tiles[i][1] + '</p></a>';
-    }).join('') + '</section>';
+    }).join('') + '</section>' + giftNote();
 };
 
 function buyBox(w) {
@@ -349,7 +356,7 @@ R.prints = function () {
       var out = stock(p.slug) <= 0;
       return '<a class="card" href="' + url('print', p.slug) + '"><div class="ph">' + img(p, 0, '(max-width:860px) 46vw, 30vw', { alt: tl(p.title), print: true, src: 1200 }) + (out ? '<span class="tag">' + T.soldOut + '</span>' : '') + '</div>' +
         '<h3>' + esc(tl(p.title)) + '</h3><p class="meta">Baryta fine art · A3, A2, A1<br><b>' + T.from + ' ' + eur(min) + '</b></p></a>';
-    }).join('') + '</div>';
+    }).join('') + '</div>' + giftNote();
 };
 
 var PSEL = {};
@@ -586,7 +593,7 @@ R.commissions = function () {
       '<label class="field"><span>' + C.what + '</span><select name="wat">' + C.whatOpts.map(function (o) { return '<option>' + o + '</option>'; }).join('') + '</select></label>' +
       '<label class="field"><span>' + C.fmt + '</span><select name="formaat">' + C.fmtOpts.map(function (o) { return '<option>' + o + '</option>'; }).join('') + '</select></label>' +
       '<label class="field"><span>' + C.story + '</span><textarea name="verhaal"></textarea></label>' +
-      '<div class="buttons"><button class="btn wide" type="submit" value="wa">' + C.viaWa + '</button><button class="btn outline wide" type="submit" value="mail">' + C.viaMail + '</button></div></form></section>';
+      '<div class="buttons"><button class="btn wide" type="submit" value="wa">' + C.viaWa + '</button><button class="btn outline wide" type="submit" value="mail">' + C.viaMail + '</button></div></form></section>' + giftNote();
 };
 
 R.about = function () {
