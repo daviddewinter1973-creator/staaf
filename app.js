@@ -10,7 +10,7 @@ var STR = {
     skip: 'Naar de inhoud', gallery: 'Galerie Staaf · Bloemgracht 158', other: 'English', cart: 'Winkelwagen',
     nav: ['Werk', 'Prints', 'In opdracht', 'Toen we daar zo zaten', 'Over Staaf'],
     seeForSale: 'Bekijk wat te koop is', allSeries: 'Alle reeksen', commission: 'Schilderij in opdracht',
-    work: 'Werk', all: 'Alles', forSale: 'Te koop', sold: 'Verkocht', reserved: 'Gereserveerd', notForSale: 'Niet te koop',
+    work: 'Werk', all: 'Alles', forSale: 'Te koop', sold: 'Verkocht', reserved: 'Gereserveerd', unframedNote: 'Dit doek is van het frame gehaald en wordt niet meer actief aangeboden. Toch interesse? Stel je vraag, dan spreken we samen een prijs af.', notForSale: 'Niet te koop',
     works: function (n) { return n === 1 ? '1 werk' : n + ' werken'; }, none: 'Hier staat (nog) niets. Kies een andere reeks.',
     allWorks: 'Alle werken', medium: 'Techniek', size: 'Formaat', frame: 'Lijst', frameYes: 'Zwarte houten baklijst', series: 'Reeks',
     addCart: 'In winkelwagen', inCart: 'In je winkelwagen', toCart: 'Naar winkelwagen', added: 'Toegevoegd aan je winkelwagen',
@@ -58,7 +58,7 @@ var STR = {
     skip: 'Skip to content', gallery: 'Galerie Staaf · Bloemgracht 158', other: 'Nederlands', cart: 'Cart',
     nav: ['Work', 'Prints', 'Commissions', 'Toen we daar zo zaten', 'About'],
     seeForSale: 'See what is for sale', allSeries: 'All series', commission: 'Commission a painting',
-    work: 'Work', all: 'All', forSale: 'For sale', sold: 'Sold', reserved: 'Reserved', notForSale: 'Not for sale',
+    work: 'Work', all: 'All', forSale: 'For sale', sold: 'Sold', reserved: 'Reserved', unframedNote: 'This canvas has been taken off its stretcher and is no longer actively offered. Interested anyway? Ask us and we will agree on a price together.', notForSale: 'Not for sale',
     works: function (n) { return n === 1 ? '1 work' : n + ' works'; }, none: 'Nothing here (yet). Try another series.',
     allWorks: 'All work', medium: 'Medium', size: 'Size', frame: 'Frame', frameYes: 'Black wooden box frame', series: 'Series',
     addCart: 'Add to cart', inCart: 'In your cart', toCart: 'Go to cart', added: 'Added to your cart',
@@ -163,6 +163,9 @@ function mergeLive() {
     if (!o) return w;
     var m = {}; for (var k in w) m[k] = w[k]; for (var j in o) m[j] = o[j];
     return m;
+  }).map(function (w) { // Verleiding: van het frame gehaald, niet meer te koop (behalve op aanvraag)
+    if (w.series && w.series.indexOf('verleiding') >= 0 && w.status === 'beschikbaar' && w.slug !== 'doe-dan') { var c = {}; for (var k in w) c[k] = w[k]; c.status = 'niet te koop'; c.price = null; return c; }
+    return w;
   }).map(function (w) { // de reeks 'laag' is opgegaan in 'ouder' (eerder werk)
     if (w.series && (w.series.indexOf('laag') >= 0 || w.series.indexOf('kaalkopjes') >= 0)) { var c = {}; for (var k in w) c[k] = w[k]; c.series = w.series.map(function (s) { return s === 'laag' || s === 'kaalkopjes' ? 'ouder' : s; }).filter(function (s, i, a) { return a.indexOf(s) === i; }); return c; }
     return w;
@@ -317,7 +320,7 @@ function buyBox(w) {
   } else if (w.status === 'gereserveerd') {
     h += '<p class="state res">' + T.reserved + '</p><p class="note" style="margin:0 0 16px">' + T.resNote + '</p><div class="buttons"><button class="btn outline wide" data-ask="wait">' + T.askTitle.wait + '</button></div>';
   } else if (w.status === 'niet te koop') {
-    h += '<p class="state sold">' + T.notForSale + '</p><div class="buttons"><button class="btn outline wide" data-ask="q">' + T.ask + '</button></div>';
+    h += '<p class="state sold">' + T.notForSale + '</p>' + (w.series.indexOf('verleiding') >= 0 ? '<p class="note" style="margin:0 0 16px">' + T.unframedNote + '</p>' : '') + '<div class="buttons"><button class="btn outline wide" data-ask="q">' + T.ask + '</button></div>';
   } else {
     h += '<p class="state sold">' + T.sold + '</p><p class="note" style="margin:0 0 16px">' + T.soldNote + '</p><div class="buttons"><a class="btn wide" href="' + url('commissions') + '">' + T.soldCta + '</a></div>';
   }
