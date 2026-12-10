@@ -1088,14 +1088,152 @@
   force = true
 
 [[redirects]]
+  from = "/stafies-1/biertje-beer"
+  to = "/werk/biertje"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/stickie-reefer"
+  to = "/werk/stickie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/bladluis-greenfly"
+  to = "/werk/bladluis"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/zingen-sing"
+  to = "/werk/zingen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/de-duivel"
+  to = "/werk/de-duivel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/beun-moonlighter"
+  to = "/werk/beun"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/review"
+  to = "/werk/review"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/schuim"
+  to = "/werk/schuim"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/verliefd-in-love"
+  to = "/werk/verliefd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/balkon-balcony"
+  to = "/werk/balkon"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/zorgen-worries"
+  to = "/werk/zorgen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/snot"
+  to = "/werk/snot"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/modem"
+  to = "/werk/modem"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/poopy"
+  to = "/werk/poopy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/koos"
+  to = "/werk/koos"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/bootje-varen-boating"
+  to = "/werk/bootje-varen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/shoot"
+  to = "/werk/shoot"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/sea-monkeys"
+  to = "/werk/sea-monkeys"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/stekkie-spot"
+  to = "/werk/stekkie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/ijsselmeer"
+  to = "/werk/ijsselmeer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/voetenkonijn-feet-rabbit"
+  to = "/werk/voetenkonijn"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/egypte-egypt"
+  to = "/werk/egypte"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stafies-1/fit-n-fold"
+  to = "/werk/fit-n-fold"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/stafies-1/*"
-  to = "/?reeks=alle"
+  to = "/?reeks=stafies"
   status = 301
   force = true
 
 [[redirects]]
   from = "/stafies-1"
-  to = "/?reeks=alle"
+  to = "/?reeks=stafies"
   status = 301
   force = true
 

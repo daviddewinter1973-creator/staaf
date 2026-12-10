@@ -5426,6 +5426,606 @@
      "max": 2000
     }
    ]
+  },
+  {
+   "slug": "biertje",
+   "title": {
+    "nl": "Biertje",
+    "en": "Beer"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 167,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "stickie",
+   "title": {
+    "nl": "Stickie",
+    "en": "Reefer"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 168,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "bladluis",
+   "title": {
+    "nl": "Bladluis",
+    "en": "Greenfly"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 169,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "zingen",
+   "title": {
+    "nl": "Zingen",
+    "en": "Sing"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 170,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "de-duivel",
+   "title": {
+    "nl": "De duivel",
+    "en": "The devil"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 171,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "beun",
+   "title": {
+    "nl": "Beun",
+    "en": "Moonlighter"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 172,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "review",
+   "title": {
+    "nl": "Review",
+    "en": "Review"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 173,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "schuim",
+   "title": {
+    "nl": "Schuim",
+    "en": "Foam"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 174,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "verliefd",
+   "title": {
+    "nl": "Verliefd",
+    "en": "In love"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 175,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "balkon",
+   "title": {
+    "nl": "Balkon",
+    "en": "Balcony"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 176,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "zorgen",
+   "title": {
+    "nl": "Zorgen",
+    "en": "Worries"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 177,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "snot",
+   "title": {
+    "nl": "Snot",
+    "en": "Snot"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 178,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "modem",
+   "title": {
+    "nl": "Modem",
+    "en": "Modem"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 179,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "poopy",
+   "title": {
+    "nl": "Poopy",
+    "en": "Poopy"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 180,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "koos",
+   "title": {
+    "nl": "Koos",
+    "en": "Koos"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 181,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "bootje-varen",
+   "title": {
+    "nl": "Bootje varen",
+    "en": "Boating"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "niet te koop",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 182,
+   "pics": [
+    {
+     "r": 1.3994,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "shoot",
+   "title": {
+    "nl": "Shoot",
+    "en": "Shoot"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 183,
+   "pics": [
+    {
+     "r": 1.3258,
+     "max": 2000
+    }
+   ]
+  },
+  {
+   "slug": "sea-monkeys",
+   "title": {
+    "nl": "Sea monkeys",
+    "en": "Sea monkeys"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 184,
+   "pics": [
+    {
+     "r": 1.3263,
+     "max": 1200
+    }
+   ]
+  },
+  {
+   "slug": "stekkie",
+   "title": {
+    "nl": "Stekkie",
+    "en": "Spot"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 185,
+   "pics": [
+    {
+     "r": 1.3263,
+     "max": 1200
+    }
+   ]
+  },
+  {
+   "slug": "ijsselmeer",
+   "title": {
+    "nl": "IJsselmeer",
+    "en": "IJsselmeer"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 186,
+   "pics": [
+    {
+     "r": 1.3263,
+     "max": 1200
+    }
+   ]
+  },
+  {
+   "slug": "voetenkonijn",
+   "title": {
+    "nl": "Voetenkonijn",
+    "en": "Feet rabbit"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 187,
+   "pics": [
+    {
+     "r": 1.3263,
+     "max": 1200
+    }
+   ]
+  },
+  {
+   "slug": "egypte",
+   "title": {
+    "nl": "Egypte",
+    "en": "Egypt"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 188,
+   "pics": [
+    {
+     "r": 1.3263,
+     "max": 1200
+    }
+   ]
+  },
+  {
+   "slug": "fit-n-fold",
+   "title": {
+    "nl": "Fit-N-Fold",
+    "en": "Fit-N-Fold"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 189,
+   "pics": [
+    {
+     "r": 1.3263,
+     "max": 1200
+    }
+   ]
+  },
+  {
+   "slug": "carnaval",
+   "title": {
+    "nl": "Carnaval",
+    "en": "Carnival"
+   },
+   "series": [
+    "stafies"
+   ],
+   "status": "verkocht",
+   "price": null,
+   "size": "60 × 45 cm",
+   "medium": {
+    "nl": "Print en acryl op doek",
+    "en": "Print and acrylic on canvas"
+   },
+   "frame": true,
+   "src": 190,
+   "pics": [
+    {
+     "r": 1.3263,
+     "max": 1200
+    }
+   ]
   }
  ],
  "prints": [
