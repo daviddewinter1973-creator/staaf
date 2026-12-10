@@ -164,7 +164,7 @@ function mergeLive() {
     var m = {}; for (var k in w) m[k] = w[k]; for (var j in o) m[j] = o[j];
     return m;
   }).map(function (w) { // Verleiding: van het frame gehaald, niet meer te koop (behalve op aanvraag)
-    if (w.series && w.series.indexOf('verleiding') >= 0 && w.status === 'beschikbaar' && w.slug !== 'doe-dan') { var c = {}; for (var k in w) c[k] = w[k]; c.status = 'niet te koop'; c.price = null; return c; }
+    if (w.series && w.series.indexOf('verleiding') >= 0 && w.status === 'beschikbaar' && w.slug !== 'doe-dan') { var c = {}; for (var k in w) c[k] = w[k]; c.status = 'niet te koop'; c.price = null; c.frame = false; return c; }
     return w;
   }).map(function (w) { // de reeks 'laag' is opgegaan in 'ouder' (eerder werk)
     if (w.series && (w.series.indexOf('laag') >= 0 || w.series.indexOf('kaalkopjes') >= 0)) { var c = {}; for (var k in w) c[k] = w[k]; c.series = w.series.map(function (s) { return s === 'laag' || s === 'kaalkopjes' ? 'ouder' : s; }).filter(function (s, i, a) { return a.indexOf(s) === i; }); return c; }
