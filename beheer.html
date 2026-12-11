@@ -55,7 +55,7 @@
     <img src="/img/staaf.webp" alt="Staaf" width="240" style="margin-bottom:20px">
     <h1 class="h2">Beheer</h1>
     <form id="lf">
-      <label class="field"><span>Wachtwoord</span><input type="password" name="pw" autocomplete="current-password" required></label>
+      <input type="text" name="username" value="staaf" autocomplete="username" readonly hidden style="display:none"><label class="field"><span>Wachtwoord</span><input type="password" name="pw" autocomplete="current-password" required></label><label style="display:flex;gap:8px;align-items:center;margin:0 0 14px;font-size:14px"><input type="checkbox" id="remember" checked> Ingelogd blijven op dit apparaat</label>
       <button class="btn wide">Inloggen</button>
       <p class="msg err" id="lerr" hidden></p>
     </form>
@@ -71,7 +71,7 @@
         <button data-tab="verkopen">Verkopen</button>
         <button data-tab="teksten">Teksten</button>
       </div>
-      <a href="/" class="textlink">Naar de site</a>
+      <a href="/" class="textlink">Naar de site</a> <a href="#" class="textlink" id="logout" style="margin-left:18px">Uitloggen</a>
     </div>
 
     <section data-pane="werken">
@@ -129,7 +129,7 @@
 
 <script>
 (function () {
-var PW = sessionStorage.getItem('staaf-pw') || '';
+var PW = sessionStorage.getItem('staaf-pw') || localStorage.getItem('staaf-pw') || '';
 var DATA, ST, ASOF, CH = {}, PCH = {}, OPEN = null;
 var $ = function (s, r) { return (r || document).querySelector(s); };
 var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -325,9 +325,10 @@ $('#nf').onsubmit = function (e) {
 
 $('#lf').onsubmit = function (e) {
   e.preventDefault(); PW = this.pw.value;
-  load().then(function () { sessionStorage.setItem('staaf-pw', PW); }).catch(function (j) { var m = $('#lerr'); m.textContent = (j && j.error) || 'Inloggen mislukt'; m.hidden = false; });
+  load().then(function () { sessionStorage.setItem('staaf-pw', PW); try { if ($('#remember').checked) localStorage.setItem('staaf-pw', PW); else localStorage.removeItem('staaf-pw'); } catch (e) {} }).catch(function (j) { var m = $('#lerr'); m.textContent = (j && j.error) || 'Inloggen mislukt'; m.hidden = false; });
 };
-if (PW) load().catch(function () { sessionStorage.removeItem('staaf-pw'); PW = ''; });
+document.getElementById('logout').addEventListener('click', function (e) { e.preventDefault(); try { localStorage.removeItem('staaf-pw'); } catch (x) {} sessionStorage.removeItem('staaf-pw'); location.reload(); });
+if (PW) load().catch(function () { sessionStorage.removeItem('staaf-pw'); try { localStorage.removeItem('staaf-pw'); } catch (e) {} PW = ''; });
 /* ---------- Teksten ---------- */
 function textFields() {
   var f = Object.keys(DATA.texts || {}).map(function (k) { var d = DATA.texts[k]; return { k: k, label: d.label, nl: d.nl, en: d.en }; });
