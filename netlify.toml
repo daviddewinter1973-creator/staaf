@@ -3,6 +3,31 @@
   functions = "netlify/functions"
 
 # Oud domein (wordt opgezegd): alles naar Toen we daar zo zaten
+# toenwedaarzozaten.nl (bij OVH): alles naar Toen we daar zo zaten
+[[redirects]]
+  from = "https://toenwedaarzozaten.nl/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.toenwedaarzozaten.nl/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://toenwedaarzozaten.nl/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.toenwedaarzozaten.nl/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "https://toenwedaarzozaten.amsterdam/*"
   to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
