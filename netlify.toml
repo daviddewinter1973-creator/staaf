@@ -2,6 +2,31 @@
   publish = "."
   functions = "netlify/functions"
 
+# Oud domein (wordt opgezegd): alles naar Toen we daar zo zaten
+[[redirects]]
+  from = "https://toenwedaarzozaten.amsterdam/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.toenwedaarzozaten.amsterdam/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://toenwedaarzozaten.amsterdam/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.toenwedaarzozaten.amsterdam/*"
+  to = "https://www.staaf.nl/toen-we-daar-zo-zaten"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/api/state"
   to = "/.netlify/functions/state"
