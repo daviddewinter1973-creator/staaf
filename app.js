@@ -765,13 +765,16 @@ function toast(msg) {
   clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 4200);
 }
 function lightbox(item, n, isPrint) {
+  return openLb(item.pics.length, function (i) { return pic(item, i, 2000, isPrint); }, n, tl(item.title));
+}
+function openLb(count, src, n, alt) {
   var lb = document.createElement('div'); lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
-  var many = item.pics.length > 1;
-  function show() { lb.querySelector('img').src = pic(item, n, 2000, isPrint); }
-  lb.innerHTML = '<img alt="' + esc(tl(item.title)) + '"><button class="x" type="button">' + (L === 'en' ? 'Close' : 'Sluiten') + ' ✕</button>' + (many ? '<button class="prev" type="button" aria-label="Vorige">‹</button><button class="next" type="button" aria-label="Volgende">›</button>' : '');
+  var many = count > 1;
+  function show() { lb.querySelector('img').src = src(n); }
+  lb.innerHTML = '<img alt="' + esc(alt) + '"><button class="x" type="button">' + (L === 'en' ? 'Close' : 'Sluiten') + ' ✕</button>' + (many ? '<button class="prev" type="button" aria-label="Vorige">‹</button><button class="next" type="button" aria-label="Volgende">›</button>' : '');
   document.body.appendChild(lb); show();
   var close = function () { lb.remove(); document.removeEventListener('keydown', key); };
-  var step = function (d) { n = (n + d + item.pics.length) % item.pics.length; show(); };
+  var step = function (d) { n = (n + d + count) % count; show(); };
   var key = function (e) { if (e.key === 'Escape') close(); if (many && e.key === 'ArrowRight') step(1); if (many && e.key === 'ArrowLeft') step(-1); };
   document.addEventListener('keydown', key);
   lb.addEventListener('click', function (e) {
@@ -878,6 +881,13 @@ document.addEventListener('click', function (e) {
   else if (b.classList.contains('main')) {}
   else if (b.dataset.rm != null) { CART.splice(+b.dataset.rm, 1); saveCart(); if (!CART.length) render(); else drawCart(); }
   else if (b.dataset.q) { var l = CART[+b.dataset.i]; l.qty = Math.max(1, Math.min(10, l.qty + +b.dataset.q)); saveCart(); drawCart(); }
+});
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('.tw-views a');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  var links = $$('.tw-views a'), urls = links.map(function (x) { return x.getAttribute('href'); });
+  openLb(urls.length, function (i) { return urls[i]; }, links.indexOf(a), $('h1') ? $('h1').textContent : '');
 });
 document.addEventListener('click', function (e) {
   var m = e.target.closest('.stage .main');
