@@ -89,7 +89,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 /* ---------- Werkpagina ---------- */
 .crumb{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink2);display:inline-block;margin-bottom:28px}
 .crumb:hover{color:var(--ink)}
-.product{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,80px);align-items:start}
+.product{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:start}
 .stage{margin:0}
 .stage .wall{background:#fff;display:grid;place-items:center;padding:clamp(16px,4vw,56px);min-height:min(70vh,640px)}
 .stage .main{max-height:76vh;width:auto;cursor:zoom-in;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
@@ -275,7 +275,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 .inkijk .spread{display:flex;flex:0 0 auto;scroll-snap-align:start;box-shadow:0 10px 22px -14px rgba(0,0,0,.4)}
 .inkijk img{height:clamp(180px,28vw,320px);width:auto;display:block}
 .tw-krant{margin-top:96px}
-.krant-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 18px}
+.krant-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 18px}
 .krant-grid a{text-decoration:none;color:var(--ink)}
 .krant-grid img{width:100%;height:auto;display:block;background:var(--wall);box-shadow:0 8px 18px -12px rgba(0,0,0,.4)}
 .krant-grid span{display:block;font:600 11px/1.35 var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-top:10px}
@@ -288,6 +288,7 @@ main{max-width:var(--w);margin:0 auto;padding:clamp(36px,6vw,72px) var(--gut) 96
 .tw-paper{margin-top:88px;align-items:center}
 .tw-paper img{width:100%;height:auto;box-shadow:0 10px 22px -14px rgba(0,0,0,.4)}
 .tw-more{margin-top:88px}
-@media (max-width:860px){.krant-grid{grid-template-columns:repeat(3,1fr)}.tw-videos{grid-template-columns:1fr}}
+@media (max-width:860px){.krant-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tw-videos{grid-template-columns:1fr}}
 
 .gift{margin:72px 0 0;padding:28px 0 0;border-top:1px solid var(--line,#ddd);max-width:44em}.gift h2{margin:0 0 8px}.gift p{margin:0 0 14px}
+.product>*,.krant-grid>*{min-width:0}.krant-grid span{overflow-wrap:anywhere}
